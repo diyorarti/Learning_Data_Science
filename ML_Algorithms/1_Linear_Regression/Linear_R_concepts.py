@@ -187,7 +187,7 @@ Polynomial Regression (22)
 
 
 
-# Exponent
+# Exponent 
 """
 Training Methods:
     1. Batch Gradient Descent
@@ -506,6 +506,33 @@ Bayesian information criterion (BIC)
         BIC usualy favors simpler models than more stronyly than AIC.
 """
 
+# Polynomical Features
+"""
+Polynomial features is a feature engineering technique that creates new features by raising existing numerical features
+to different powers or multiplying features together.
+It allows Linear Regression to model nonlinear relationships between independent variables(X) and the target variable(y).
+Standard Simple Linear Regression assumes a linear relationship. But real-wrold relationships are not always straight lines.
+
+    Mathematically:
+        A. Standard Linear Regression :          ŷ = b + w₁x
+        B. Polynomial Regression — Degree 2:     ŷ = b + w₁x + w₂x²
+        C. Polynomial Regression — Degree 3:     ŷ = b + w₁x + w₂x² + w₃x³
+    
+    Advantages:
+        1.captures nonlinear relationships whine using Linear Regression
+        2.Offers flexibility without needing a completely different model.
+    Adadvantages:
+        1.Higher polynomial degrees increase overfitting risk.
+        2.Polynomial features may be strongly correlated, causing multicollinearity.
+        3.The number of features grows quickly as the number of original variables increases.
+        4.High-degree terms can create numerical instability.
+"""
+
+# Regularizations
+"""
+L1 Regularization (Lasso Regression)
+    
+"""
 
 # Requirements on data to apply Linear Regression:
 """
