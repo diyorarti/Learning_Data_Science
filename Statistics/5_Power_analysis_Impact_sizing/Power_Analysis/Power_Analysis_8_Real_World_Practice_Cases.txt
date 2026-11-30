@@ -38,30 +38,30 @@ distributed observations.
 
 
 CASE 2 — TWO INDEPENDENT POPULATION MEANS
-Company: ShopNova | Department: Product Experimentation
-Topic: Recommendation Algorithm A/B Test
+  Company: ShopNova | Department: Product Experimentation
+  Topic: Recommendation Algorithm A/B Test
 
-MESSAGE FROM THE PRODUCT MANAGER:
-"Our current recommendation algorithm generates an average order value of
-120 PLN. The Machine Learning team has developed a new algorithm that we
-believe could increase average order value to 128 PLN.
+  MESSAGE FROM THE PRODUCT MANAGER:
+  "Our current recommendation algorithm generates an average order value of
+  120 PLN. The Machine Learning team has developed a new algorithm that we
+  believe could increase average order value to 128 PLN.
 
-Historical data indicates a standard deviation of approximately 35 PLN.
-We want to run a randomized A/B test with equal traffic allocation, 80%
-statistical power, and a 5% significance level.
+  Historical data indicates a standard deviation of approximately 35 PLN.
+  We want to run a randomized A/B test with equal traffic allocation, 80%
+  statistical power, and a 5% significance level.
 
-How many customers should we assign to each group?"
+  How many customers should we assign to each group?"
 
-YOUR ASSIGNMENT:
-- Identify the statistical test and write the hypotheses.
-- Calculate Cohen's d.
-- Calculate required sample size per group and total sample size with Python.
-- Interpret the result as an experiment-planning recommendation.
+  YOUR ASSIGNMENT:
+  - Identify the statistical test and write the hypotheses.
+  - Calculate Cohen's d.
+  - Calculate required sample size per group and total sample size with Python.
+  - Interpret the result as an experiment-planning recommendation.
 
-PLANNING ASSUMPTIONS:
-Two-sided test; independent observations; normal outcomes; equal population
-variances; 50/50 allocation. The metric is spending per randomized customer
-over a fixed observation window.s
+  PLANNING ASSUMPTIONS:
+  Two-sided test; independent observations; normal outcomes; equal population
+  variances; 50/50 allocation. The metric is spending per randomized customer
+  over a fixed observation window.s
 
 
 CASE 3 — TWO DEPENDENT POPULATION MEANS

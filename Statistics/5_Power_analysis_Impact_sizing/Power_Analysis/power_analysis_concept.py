@@ -309,8 +309,8 @@ One-Sample Mean Power Analysis:
         unknown population standard deviation:
             from statsmodels.stats.power import TTestPower
             analysis = TTestPower()
-            analysis.solve_power() approximate sample size
-            analysis.power() calculate the power for approximated sample size
+            analysis.solve_power()      approximate sample size
+            analysis.power()            calculate the power for approximated sample size
 """ 
 
 # Two Independent Means Power Analysis
@@ -354,10 +354,10 @@ Two Independent Means Power Analysis:
                     group allocation:
                         equal:
                             SE = √((σ_A² + σ_B²) / n)
-                            λ = ((μ_B - μ_A)√n) / √(σ_A² + σ_B²)
+                            λ = μ_B - μ_A) / SE  
                         unequal:
                             SE = √((σ_A² / n_A) + (σ_B² / n_B))
-                            λ = (μ_B - μ_A) / √((σ_A² / n_A) + (σ_B² / n_B))
+                            λ = μ_B - μ_A) / SE
 
         t-based power analysis 
             population variances are unknown:
@@ -368,7 +368,7 @@ Two Independent Means Power Analysis:
                             equal allocation:   SE = σ√(2/n)
                             unequal allocation: SE = σ√((1/n_A) + (1/n_B))
                         Noncentrality parameter:
-                            λ = (μ_B - μ_A) / (σ√((1/n_A) + (1/n_B)))
+                            λ = (μ_B - μ_A) / SE)
                         Degrees of freedom:
                             equal allocation:   df = 2 * n - 2
                             unequal allocation: df = n_A + n_B - 2
@@ -380,13 +380,35 @@ Two Independent Means Power Analysis:
                             unequal group allocation: SE = √((σ_A² / n_A) + (σ_B² / n_B))
                         Noncentrality: 
                             equal group allocation:   λ = (μ_B - μ_A) / SE
-                            unequal group allocation: λ = (μ_B - μ_A) / SE
                         Approximate degrees of freedom:
                             equal group allocation:
                                 ν ≈ ((n - 1)(σ_A² + σ_B²)²) / (σ_A⁴ + σ_B⁴)
                             unequal group allocation:
                                 df ≈ ((σ_A² / n_A) + (σ_B² / n_B))² / ((σ_A⁴ / (n_A²(n_A - 1))) +(σ_B⁴ / (n_B²(n_B - 1))))
 
+    Python Implementation:
+        known population variances:
+            from scipy.stats import norm
+                norm.ppf(): calculating critical values
+                norm.cdf(left) and norm.sf(right): power calculation
+
+        unknown population variances:
+            Pooled t-test (equal variances, equal or unequal group allocation)
+                from statsmodels.stats.power import TTestIndPower
+                nova_analysis = TTestIndPower()
+
+                    nova_analysis.solve_power(
+                            alternative = 'samaller/larger/two-sided' specify type of alternative hypothesis
+                            ratio = '1.0 or 20/80 or 30/70' specify group allocation
+                        ) approximate one group sample size
+                    nova_analysis.power(
+                            alternative = 'samaller/larger/two-sided' specify type of alternative hypothesis
+                            ratio = '1.0 or 20/80 or 30/70' specify group allocation
+                        )
+            Welch's t-test (unequal variances, equal or unequal group allocation)
+                from scipy.stats import t, nct
+                t.ppf() critical value calculation
+                nct.cdf(left) and nct.sf(right) power calculation
 """
 
 # Two dependent/Paired means Power Analysis
@@ -599,7 +621,7 @@ Categorical independence Power analysis
 
 
 
-
+ 
 # Relationships between MDE, Power, α, Variance, and n
 """
 Relationship between MDE and n
