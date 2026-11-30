@@ -19,11 +19,6 @@ II. Confidence Intervals for statistical scenarios
    7. Categorical goodness-of-fit confidence interval
    8. Categorical independence confidence interval
 
-III. Confidence Intervals for Proportions
-   1. One-proportion CI
-   2. two-proportions CI
-   3. Wald vs Wilson CI
-
 IV. Interpretation 
    1. Correct interpretation of 95% CI
    2. CI containing zero
@@ -310,7 +305,7 @@ Confidence Interval Precision refers how narrowly we can estimate an unkwown pop
  
 
 # CONFIDENCE INTERVALS FOR MEANS
-# One-sample Z confidence interval
+# One-sample confidence interval
 """
 One-Sample Z Confidence interval:
    One-Sample Z Confidence interval is a statistical method used to estimate an unknown population mean(μ) 
@@ -428,7 +423,7 @@ A two-depdenent/Paried Means Confidence Interval is a statistical method used to
       Mathematical Formua:
          CI = d̄ ± t* · (s_d / √n)
          d̄ = (Σᵢ₌₁ⁿ dᵢ) / n
-         s_d = √(Σᵢ₌₁ⁿ (dᵢ - d̄)² / (n - 1))
+         s_d = √(Σᵢ₌₁ⁿ (dᵢ - d̄)² / (n - 1)) 
          SE(d̄) = s_d / √n
          example:
             paired differences: d = [15, 10, 10, 20, 15]
@@ -442,7 +437,7 @@ A two-depdenent/Paried Means Confidence Interval is a statistical method used to
             CI = d̄ ± t* = 14 ± 5.19 = [8.81, 19.19]
 """
 
-# Confidence interval for proportions 
+#  One-propotion Confidence interval 
 """
 A One-propotion Confidence interval 
    Wald Confidence Interval
@@ -491,8 +486,11 @@ A One-propotion Confidence interval
             Adjusted Margin term:       C = z* · B = 0.16282
             Demominator:                D = (1 + z*²/n)
             Confidence Interval:        CI = (A ± C) D = [0.0279, 0.3010] = [2.79%, 30.10%]
+"""
 
-A Two-proportions Confidence Interval
+# Two-proportions Confidence Interval
+"""
+Two-proportions Confidence Interval
    A Two-porportions Confidence Interval is a statistical method used to estimate the difference between two 
    population proportions (p_B - p_A) using two indepdenet samples.
       Mathematical Formula:
@@ -511,7 +509,59 @@ A Two-proportions Confidence Interval
 
 # Three or more means (ANOVA) confidence interval
 """
+ANOVA tests whether population means differ overall. ANOVA CI estimates how large specific differences between those means might be.
+   Example: 
+      an e-commerce company tests three website designs to determine which generates higher customer spending:
+         Group	   Website design	      Sample mean spending
+            A	   Original design	   100 PLN
+            B	   New design 1	      115 PLN
+            C	   New design 2	      130 PLN
+      Hypothesis testing(ANOVA)
+         Hypothesis test asnwers: are all three population mean spending values equal ?
+            H₀: μ_A = μ_B = μ_C
+            Hₐ: At least one population mean differs
+         Confidence Intervals answers: how much higher or lower is average spending between specific groups ?
+            μ_B - μ_C, μ_A - μ_B, μ_A - μ_C
+         
+   Mathemaitcally:
+      Confidence Interval for one population mean: 
+         CIᵢ = X̄ᵢ ± t* · √(MSE / nᵢ)
+         MSE = SS_within / (N - k)
 
+      Paired mean difference CI Estimates the difference between two population means:   
+         CI = (X̄ⱼ - X̄ᵢ) ± t* · √(MSE * ((1 / nᵢ) + (1 / nⱼ)))
+         df = N - k
+
+      Tukey_Kramer CI Estimates pairwise mean differences while accounting for multiple comparisons:  
+         CIᵢⱼ = (X̄ⱼ - X̄ᵢ) ± q* · √((MSE / 2) * ((1 / nᵢ) + (1 / nⱼ)))
+         q* = q_(1-α, k, N-k)
+
+      Example:
+         An e-commerce company tests three website designs.
+         Group	   Sample mean	   Sample size	   Sample SD
+         A  	   100 PLN	      10	            20
+         B  	   115 PLN	      10	            20
+         C  	   130 PLN	      10	            20
+         MSE = 400
+         N = 30
+         k = 3
+         df = N - k = 27
+
+         Confidence Interval for Individual Group Means:
+            What is the the population mean spending for each website design ?
+            CI_A = 100 ± 2.0518 *  √400/n_i  = CI [87.02, 112.98]
+            We estimate that the population mean customer spending for design A is between 87.02 and 112.98 PLN, 
+            using an individual 95% CI.
+         
+         Confidence Intervals for Pairwise Mean Differences:
+            How much foes the population mean spending differ between two particular website designs?
+            CI_C-A = (130 - 100) ± 2.0518 * √ 400 * (1/10 + 1/10) = CI_C-A [11.65, 48.35]
+            We estimate that design C increases population mean spending relative to design A by between 11.65 and 48.35 PLN.
+
+         Tukey-Kramer Confidence Interval:
+            How large are the differences between every pair of population means, while controlling 
+            the uncertainty from making multiple comparisons?
+            CI_
 """
 
 # Categorical goodness-of-fit confidence interval
@@ -523,6 +573,9 @@ A Two-proportions Confidence Interval
 """
 
 """
+
+
+
 
 # INTERPRETATION
 # Correct interpretation of 95% CI
