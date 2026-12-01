@@ -561,17 +561,104 @@ ANOVA tests whether population means differ overall. ANOVA CI estimates how larg
          Tukey-Kramer Confidence Interval:
             How large are the differences between every pair of population means, while controlling 
             the uncertainty from making multiple comparisons?
-            CI_
+            α = 0.05, k = 3, df = 27
+            q* = 3.506
+            E = 3.506 * √((400 / 2) * (1/10 + 1/10)) = 22.18
+            CI_B-A = [-7.18, 37.18]
+            CI_C-A = [7.82, 52.18]
+            CI_C-B = [-7.18, 37.18]
 """
 
 # Categorical goodness-of-fit confidence interval
 """
+A Chi-square Gootness-of-fit checks whether an entire categorical distribution matches an expected distribution.
+Confidence Intervals estimate the population probability of each category.
 
+Example: An e-commerce company wants to understand which payment methods customers prefer.
+   The company expects customers to use three payment mehods in the following proportions:
+      Category       Expected Proportion     Observed customers      Observed proportion
+      Credit Card    50%                     120                     60%
+      Bank Transfer  30%                     50                      25%
+      Cash           20%                     30                      15%
+      Total          100%                    200                     100%
+   Hypothesis:
+      H₀: {  p_card=0.50  p_transfer=0.30  p_cash=0.20 }
+      Hₐ: At least one category probability differs
+   
+What does categorical confidence interval estimate ?
+   We can construct three confidence intervals, one for each category's population proportion:
+   Confidence interval  Parameter estimated     Business question
+   Card CI              p_card                  What percentage of cutomers prefer cards ?
+   Transfer CI          p_transfer              What percentage of customers prefer bank transfer ?
+   Cash CI              p_cash                  What percentage of customers prefer cash ?
+
+   Methods:
+      Individual category-proportion Confidence Interval (Wilson CI)
+         mathematical formula:
+            CI = (p̂ + z*²/(2n) ± z* · √((p̂(1 - p̂)/n) + (z*²/(4n²)))) / (1 + z*²/n)
+         results for our example above: 
+            Card CI = [53.08%, 66.54%]   
+            Transfer CI = [19.51%, 31.43%]
+            Cash CI = [10.71%, 20.61%]
+         We estimate the population proportion of customers preferring cards to be between approximately 53.08% and 66.54%, 
+         using an individual 95% Wilson confidence interval
+
+      Simultaneous category-proportion Confidence Interval (Tukey-Kramer CI)
+           
 """
 
 # Categorical independence confidence interval
 """
+Chi-square independence testing determines whether two categorical variables are associated.
+Confidence intervals estimate the maginitue of association and its uncertainty.
+There is no single universal Categorical independence confidence interval.
+So we use different measures of association.
+   
+   example:
+      Suppose an e-commerce company wants to investigate whether status is accosiated with purchasing behavior.
+      Company collects data from 200 customers.
+      membership     purchased     did not purchase    Total
+      Premium        80            20                  100
+      Standard       50            50                  100
+      Total          130           70                  200
+   Hypothesis:
+      H₀: Membership status and purchasing behavior are independent
+      Hₐ: Membership status and purchasing behavior are not independent 
+   But hypothesis doesn't tell us how large the association is. 
+   Confidence intervals estimate the magnitude of association and its uncertainty.
 
+   Three important CI methods:
+      Difference in proportions Confidence Interval
+      Risk Ratio Confidence Interval
+      Odds Ratio Confidence Interval
+
+   Difference in proportions Confidence Interval
+      Mathematical formula:
+         CI = (p̂₁ - p̂₂) ± z* · √((p̂₁(1 - p̂₁)/n₁) + (p̂₂(1 - p̂₂)/n₂))
+      example:
+         Premium: n₁ = 100, x₁ = 80, p̂₁ = 0.80
+         Standard: n₂ = 100, x₂ = 50, p̂₂ = 0.50
+         Difference in sample proportions: p̂₁ - p̂₂ = 0.30
+         α = 1 - CL = 0.05
+         Critical z-value: z* = ±Φ⁻¹(1 - α/2) = 1.96
+         Standard Error: SE = √((0.80 * (1 - 0.80) / 100) + (0.50 * (1 - 0.50) / 100)) = 0.0707
+         Margin of Error: E = z* · SE = 1.96 * 0.0707 = 0.1386
+         Confidence Interval: CI = [0.1745, 0.4255]
+         We estimate that the purchase probability is between 17.45 and 42.55 percentage points higher among members 
+         than among non-members.
+
+   Risk Ratio Confidence Interval
+      A risk ratio compares the probabilities by division rather than subtraction.
+      RR = p₁ / p₂
+      Mathematical formula:
+         CI = exp(ln(RR) ± z* · √((1 - p̂₁)/(n₁ * p̂₁) + (1 - p̂₂)/(n₂ * p̂₂)))
+         
+
+   Odds Ratio Confidence Interval
+      An odds ratio compares the odds of an event between two groups.
+      OR = (p₁ / (1 - p₁)) / (p₂ / (1 - p₂))
+      Mathematical formula:
+         CI = exp(ln(OR) ± z* · √((1 / x₁) + (1 / (n₁ - x₁)) + (1 / x₂) + (1 / (n₂ - x₂))))
 """
 
 
