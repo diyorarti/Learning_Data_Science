@@ -385,7 +385,7 @@ Two Independent Means Power Analysis:
                                 ν ≈ ((n - 1)(σ_A² + σ_B²)²) / (σ_A⁴ + σ_B⁴)
                             unequal group allocation:
                                 df ≈ ((σ_A² / n_A) + (σ_B² / n_B))² / ((σ_A⁴ / (n_A²(n_A - 1))) +(σ_B⁴ / (n_B²(n_B - 1))))
-
+ 
     Python Implementation:
         known population variances:
             from scipy.stats import norm
@@ -415,7 +415,7 @@ Two Independent Means Power Analysis:
 """
 Two dependent/Paired means Power Analysis:
     Assumptions:
-        1. Alterbative hypothesis: One-sided or two-sided       affects 
+        1. Alternative hypothesis: One-sided or two-sided       affects 
         2. Population variance: known or unknown                affects on power calculation
         3. Population variance assumptions: equal or unequal    no effect
         4. Group allocation: equal or unequal                   no effect
@@ -443,6 +443,18 @@ Two dependent/Paired means Power Analysis:
             paired difference:          D_i = after_i - before_i
             Noncentrality parameter:    λ = (μ_D * √n) / σ_D
             Defgrees of freedom:        df = n - 1
+
+    Library Implementation:
+        known population standard deviation:
+            from scipy.stats import norm
+            norm.ppf():                                critical value 
+            norm.cdf(left) / norm.sf(right):           power calculation
+
+        unknown population standard deviation:
+            from statsmodels.stats.power import TTestPower
+            analysis = TTestPower()
+            analysis.solve_power()      approximate sample size
+            analysis.power()            calculate the power for approximated sample size
 """
 
 # Three or more independent means (ANOVA) Power Analysis
@@ -457,26 +469,26 @@ Three or more independent means (ANOVA) Power Analysis:
 
     Sample size approximation: 
         Equal variances and balanced allocation:
-            Conhen's f: f = √(Σᵢ₌₁ᵏ (μᵢ - μ̄)² / (kσ²))
-                        μ̄ = (Σᵢ₌₁ᵏ μᵢ) / k
-            Noncentrality parameter: λ = knf²
-            Degrees of freedom: df₁ = k - 1
-                                df₂ = kn - k
+            Conhen's f:                 f = √(Σᵢ₌₁ᵏ (μᵢ - μ̄)² / (kσ²))
+                                        μ̄ = (Σᵢ₌₁ᵏ μᵢ) / k
+            Noncentrality parameter:    λ = knf²
+            Degrees of freedom:         df₁ = k - 1
+                                        df₂ = kn - k
             Minimum required sample size:
-                n_min = min{n ≥ 2 : P(F_(k-1, kn-k, knf²) > F_critical) ≥ 1 - β}
-                F_critical = F⁻¹(1 - α; k - 1, kn - k)
-            Total sample size: N = kn
+                                        n_min = min{n ≥ 2 : P(F_(k-1, kn-k, knf²) > F_critical) ≥ 1 - β}
+                                        F_critical = F⁻¹(1 - α; k - 1, kn - k)
+            Total sample size:          N = kn
     
         Equal variances + unbalanced allocation:
-            Specify allocation proportions: pᵢ = nᵢ / N,    Σᵢ₌₁ᵏ pᵢ = 1
-            Calculate weighted mean:        μ_w = Σᵢ₌₁ᵏ pᵢμᵢ
-            Calculate noncentrality:        λ = [N * Σᵢ₌₁ᵏ pᵢ(μᵢ - μ_w)²] / σ²
-            Degrees of freedom: df₁ = k - 1
-                                df₂ = N - k
+            Specify allocation proportions:     pᵢ = nᵢ / N,    Σᵢ₌₁ᵏ pᵢ = 1
+            Calculate weighted mean:            μ_w = Σᵢ₌₁ᵏ pᵢμᵢ
+            Calculate noncentrality:            λ = [N * Σᵢ₌₁ᵏ pᵢ(μᵢ - μ_w)²] / σ²
+            Degrees of freedom:                 df₁ = k - 1
+                                                df₂ = N - k
             Find the required total sample size:
-                N_min = min{N : P(F_(k-1, N-k, λ(N)) > F_critical) ≥ 1 - β}
+                                                N_min = min{N : P(F_(k-1, N-k, λ(N)) > F_critical) ≥ 1 - β}
             The candidate (N) must produce feasible integer group sizes under the chosen allocation proportions:
-                nᵢ ≈ pᵢN
+                                                nᵢ ≈ pᵢN
 
         Unequal variances and balanced allocation 
             variance-based weights:     wᵢ = n / σᵢ²
@@ -525,6 +537,17 @@ Three or more independent means (ANOVA) Power Analysis:
             Degrees of freedom:         df₁ = k - 1
                                         df₂ ≈ (k² - 1) / (3 * Σᵢ₌₁ᵏ ((1 - wᵢ/W)² / (nᵢ - 1)))
             statistical power           Power_Welch ≈ P(F_(df₁, df₂, λ) > F_critical)
+
+    Python Implementation:
+        Equal variances and balanced/unbalanced allocation:
+            from statsmodels.stats.power import FTestAnovaPower
+            analysis = FTestAnovaPower()
+            analysis.solve_power()      approximate sample size 
+            analysis.power()            calculate the power for approximated sample size
+
+        Unequl variances and balanced/unbalanced allocation(Welch's ANOVA):
+            from scipy.stats import f_oneway
+            
 """
 
 # One Sample Proportion Power Analysis
