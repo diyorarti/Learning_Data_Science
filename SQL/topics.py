@@ -18,7 +18,7 @@
     LIKE
 
 
-2. NULL Handling
+2. NULL Handling 
  ------------------------------------------------------------
    IS NULL
    IS NOT NULL
