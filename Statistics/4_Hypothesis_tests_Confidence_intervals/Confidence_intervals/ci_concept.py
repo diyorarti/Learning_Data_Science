@@ -69,8 +69,9 @@ Point Estimate
       population Variance σ²                 Sample variance s²
       population std σ                       Sample std s
       Population regression coefficient β    Estimated coefficient β
-      Estimator: The rule of statistic used to estimate the parameter, such as x̄
-      Estimte: The numerical result obtained from the sample such as 6,000 PLN
+
+   Estimator: The rule of statistic used to estimate the parameter, such as x̄
+   Estimte: The numerical result obtained from the sample such as 6,000 PLN
 
    Limitation of point estimates:
       A point estimate doesn't tell us how uncertain out estimate is.
@@ -81,7 +82,7 @@ Interval Estimate
       a company has 10,000 employees, and we want to estimate average salary, but collecting salary information from everyone would be expensive.
       suppose, we calculate 95% CI = [5600, 6400] PLN
    Formula:
-      CI = x̄ ± z* · (σ / √n) or CI = x̄ ±  E
+      CI = x̄ ± z* · (σ / √n) | CI = x̄ ±  E
       E = z* · SE 
       SE = σ / √n
 
@@ -108,7 +109,7 @@ Confidence Interval (CI) is a range of values calculated from sample data that e
          θ̂  = Point estimate of the population paramter
          E = Margin of error
          CI = Confidence Interval
-      in out example: CI = 600 ± 400 = [5,600, 6,400]
+      in out example: CI = 6000 ± 400 = [5,600, 6,400]
    Why do Data scientist use CI?
       Suppose, we conduct an A/B test and discover that a new website design increases conversion rate by 2% percentage points.
       without CI, we only know the observed difference.
@@ -142,7 +143,7 @@ A Confidence Level is the long-run percentage of confidence intervals expected t
          So, 90 out of 100 intervals contain the true parameter.
    
    What does a 95% CI mean?
-         Suppose repeatig the same experiment 1,000 times:
+         Suppose repeating the same experiment 1,000 times:
             1.randomly select 200 employees
             2.calculate the sample mean
             3.construct a 95% CI
@@ -528,7 +529,7 @@ ANOVA tests whether population means differ overall. ANOVA CI estimates how larg
          CIᵢ = X̄ᵢ ± t* · √(MSE / nᵢ)
          MSE = SS_within / (N - k)
 
-      Paired mean difference CI Estimates the difference between two population means:   
+      Pairwise mean difference CI Estimates the difference between two population means:   
          CI = (X̄ⱼ - X̄ᵢ) ± t* · √(MSE * ((1 / nᵢ) + (1 / nⱼ)))
          df = N - k
 
@@ -593,7 +594,7 @@ What does categorical confidence interval estimate ?
    Cash CI              p_cash                  What percentage of customers prefer cash ?
 
    Methods:
-      Individual category-proportion Confidence Interval (Wilson CI)
+      1.Individual category-proportion Confidence Interval (Wilson CI)
          mathematical formula:
             CI = (p̂ + z*²/(2n) ± z* · √((p̂(1 - p̂)/n) + (z*²/(4n²)))) / (1 + z*²/n)
          results for our example above: 
@@ -603,8 +604,12 @@ What does categorical confidence interval estimate ?
          We estimate the population proportion of customers preferring cards to be between approximately 53.08% and 66.54%, 
          using an individual 95% Wilson confidence interval
 
-      Simultaneous category-proportion Confidence Interval (Tukey-Kramer CI)
-           
+      2.Simultaneous category-proportion Confidence Interval (Bonferroni-adjusted Wilson)
+         A Bonferroni-adjusted Wilson Confidence Interval estimates several population category proportions while
+         maintaining approximately 95% confidence that all the intervals cover their respective true proportions together.
+         Mathematical formula:
+            α_adjusted = α / k
+            CI = (p̂ + z*²/(2n) ± z* · √((p̂(1 - p̂)/n) + (z*²/(4n²)))) / (1 + z*²/n)    
 """
 
 # Categorical independence confidence interval
@@ -660,8 +665,7 @@ So we use different measures of association.
       Mathematical formula:
          CI = exp(ln(OR) ± z* · √((1 / x₁) + (1 / (n₁ - x₁)) + (1 / x₂) + (1 / (n₂ - x₂))))
 """
-
-
+ 
 
 
 # INTERPRETATION
@@ -983,9 +987,4 @@ logistic regression coefficient βⱼ, based on the observed data.
    Interpreation: 
       The 95% Wald CI suggests that the true population log-odds coefficient is between 
       approximately 0.208 and 0.992, under the model and large-sample assumptions.
-"""
-
-# Odds-ratio CI
-"""
-
 """
