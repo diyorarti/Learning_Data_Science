@@ -489,7 +489,7 @@ Three or more independent means (ANOVA) Power Analysis:
                                                 N_min = min{N : P(F_(k-1, N-k, λ(N)) > F_critical) ≥ 1 - β}
             The candidate (N) must produce feasible integer group sizes under the chosen allocation proportions:
                                                 nᵢ ≈ pᵢN
-
+ 
         Unequal variances and balanced allocation 
             variance-based weights:     wᵢ = n / σᵢ²
             weighted population mean:   μ_w = (Σᵢ₌₁ᵏ wᵢμᵢ) / (Σᵢ₌₁ᵏ wᵢ)

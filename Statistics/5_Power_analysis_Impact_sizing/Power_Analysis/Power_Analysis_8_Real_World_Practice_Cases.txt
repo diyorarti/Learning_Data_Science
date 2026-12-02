@@ -93,34 +93,34 @@ CASE 3 — TWO DEPENDENT POPULATION MEANS
 
 
 CASE 4 — THREE OR MORE INDEPENDENT POPULATION MEANS (ANOVA)
-Company: LearnSphere | Department: Growth & Product
-Topic: Comparing Three Onboarding Experiences
+  Company: LearnSphere | Department: Growth & Product
+  Topic: Comparing Three Onboarding Experiences
 
-MESSAGE FROM THE HEAD OF GROWTH:
-"We have developed three onboarding experiences for our online learning
-platform. We want to understand whether onboarding design affects the
-average number of minutes new users spend learning during their first week.
+  MESSAGE FROM THE HEAD OF GROWTH:
+  "We have developed three onboarding experiences for our online learning
+  platform. We want to understand whether onboarding design affects the
+  average number of minutes new users spend learning during their first week.
 
-The Product team expects these group averages:
-  Experience A: 40 minutes
-  Experience B: 45 minutes
-  Experience C: 52 minutes
+  The Product team expects these group averages:
+    Experience A: 40 minutes
+    Experience B: 45 minutes
+    Experience C: 52 minutes
 
-Based on previous cohorts, the common within-group standard deviation is
-around 15 minutes. We need an experiment with 80% power and alpha = 0.05.
+  Based on previous cohorts, the common within-group standard deviation is
+  around 15 minutes. We need an experiment with 80% power and alpha = 0.05.
 
-How many users should we recruit for each onboarding experience?"
+  How many users should we recruit for each onboarding experience?"
 
-YOUR ASSIGNMENT:
-- Identify the correct statistical test and write the hypotheses.
-- Calculate Cohen's f using the expected group means and SD.
-- Determine required sample size per group and overall using Python.
-- Explain what an overall significant test would and would not establish.
+  YOUR ASSIGNMENT:
+  - Identify the correct statistical test and write the hypotheses.
+  - Calculate Cohen's f using the expected group means and SD.
+  - Determine required sample size per group and overall using Python.
+  - Explain what an overall significant test would and would not establish.
 
-PLANNING ASSUMPTIONS:
-Three independent, equally sized groups; normally distributed outcomes;
-equal within-group population variances. The primary objective is the
-overall ANOVA, not individual pairwise comparisons.
+  PLANNING ASSUMPTIONS:
+  Three independent, equally sized groups; normally distributed outcomes;
+  equal within-group population variances. The primary objective is the
+  overall ANOVA, not individual pairwise comparisons.
 
 
 CASE 5 — ONE POPULATION PROPORTION
