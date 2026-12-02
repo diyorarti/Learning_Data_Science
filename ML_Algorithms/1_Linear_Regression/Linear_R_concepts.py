@@ -531,7 +531,46 @@ Standard Simple Linear Regression assumes a linear relationship. But real-wrold 
 # Regularizations
 """
 L1 Regularization (Lasso Regression)
+    L1 Regrularization, also known as Lasso Regression (Least Absolute Shrinkage and Selection Operator),
+    is a regularization technique that adds a penalty proportional to the absolute values of the model's 
+    coefficients to the Linear Regression cost function.
+
+    Its main purposes are:
+        1. Prevent overfitting by discouraging large coefficients
+        2. Perform automatic feature selection by shrinking some coefficients to exactly zero
+        3. Improve model generalization by reducing model complexity
     
+    L1 Regularization Usage:
+        Suppose we are building a Linear Regression model to predict house price using 20 featurs.
+            features: [size, location, age, number of rooms, floor, elevator, and 15 other features].
+        here:
+            size, locatio age, rooms might be useful features
+            others might contribute very little predictive information
+        In Odinary Linear Regression, the model can assign nonzero coefficients to all 20 features, including irrelevant ones.
+        This leads to overfitting
+        Lasso Regression addresses this by penalizing the absolute values of the coefficients. As a result, some coefficients
+        may be exactly zero, effectively removing features fomr the model
+    
+    Mathematically:
+        J(w, b) = (1 / (2m)) * Σᵢ₌₁ᵐ (y⁽ⁱ⁾ - ŷ⁽ⁱ⁾)² + λ * Σⱼ₌₁ᵖ |wⱼ|
+        λ * Σⱼ₌₁ᵖ |wⱼ| - Regulaization term
+        (1 / (2m)) * Σᵢ₌₁ᵐ (y⁽ⁱ⁾ - ŷ⁽ⁱ⁾)² - MSE cost function
+
+    Lambda λ:
+        Lambda λ strongly affects regulaization
+        λ = 0: No regularization. Equivalent to the ordinary least-squares objective.
+            Small λ: Weak regularization. Most coefficients remain nonzero.
+            Large λ: Strong regularization. More coefficients may become exactly zero.
+            Very large λ: All feature coefficients may become zero, leaving only the intercept.
+
+    Disadvantages:
+        Excessive regularization causes underfitting
+        Can remove useful predictors
+        Can be unstable with highly correlated features
+        Sensitive to feature scaling
+
+L2 Regularization (Ridge Regulaization):
+
 """
 
 # Requirements on data to apply Linear Regression:
