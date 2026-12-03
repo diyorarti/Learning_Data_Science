@@ -553,8 +553,12 @@ L1 Regularization (Lasso Regression)
     
     Mathematically:
         J(w, b) = (1 / (2m)) * Σᵢ₌₁ᵐ (y⁽ⁱ⁾ - ŷ⁽ⁱ⁾)² + λ * Σⱼ₌₁ᵖ |wⱼ|
-        λ * Σⱼ₌₁ᵖ |wⱼ| - Regulaization term
-        (1 / (2m)) * Σᵢ₌₁ᵐ (y⁽ⁱ⁾ - ŷ⁽ⁱ⁾)² - MSE cost function
+            Regulaization term:     λ * Σⱼ₌₁ᵖ |wⱼ|
+            Half-MSE cost function: (1 / (2m)) * Σᵢ₌₁ᵐ (y⁽ⁱ⁾ - ŷ⁽ⁱ⁾)²
+
+        How coefficients are updated in Lasso Regression:
+            Weights: g_wⱼ = (1 / m) * Σᵢ₌₁ᵐ (ŷ⁽ⁱ⁾ - y⁽ⁱ⁾) xⱼ⁽ⁱ⁾ + λ sign(wⱼ)
+            Bias:    ∂J/∂b = (1 / m) * Σᵢ₌₁ᵐ (ŷ⁽ⁱ⁾ - y⁽ⁱ⁾)
 
     Lambda λ:
         Lambda λ strongly affects regulaization
@@ -570,6 +574,40 @@ L1 Regularization (Lasso Regression)
         Sensitive to feature scaling
 
 L2 Regularization (Ridge Regulaization):
+    L2 Regularization also know Ridge Regression is a regularization technique that adds a penalty proportional
+    to the sum of squared model coefficients to the Linear Regression cost function.
+
+    Its main purposes are:
+        1.Prevent overfitting by discouraging large coefficients
+        2.Reduce model complexity by shrinking coefficients toward zero
+        3.Improve generalization by reducing variance
+        4.Handle multicollinearity by stabilizing coefficients estimates when predictors are highly correlated
+
+    Unlike Lasso Regression(L1), Ridge Regression(L2) generally does not set coefficients exactly to zero.
+
+    L2 Regularization Usage:
+        Suppose we are predicting house price using these features:
+            1.Hourse price
+            2.Number of bedrooms
+            3.Number of bathrooms
+            4.Building age
+            5.Distance to the city center
+        Some features may be strongly correlated.For example large hourse tend to have more bedrooms.
+        In Ordinary Linear Regression, highly correlated features can produce ustable coefficient estimates,
+        especially when the dataset is small or noisy.
+        Ridge Regression(L2) adds a penalty for large coefficients, encouraging the model to distribute weight more 
+        conservatively across the predictors.
+
+    Mathematically:
+        J(w, b) = (1 / (2m)) * Σᵢ₌₁ᵐ (y⁽ⁱ⁾ - ŷ⁽ⁱ⁾)² + (λ / 2) * Σⱼ₌₁ᵖ wⱼ²
+            Half-MSE Cost Function: (1 / (2m)) * Σᵢ₌₁ᵐ (y⁽ⁱ⁾ - ŷ⁽ⁱ⁾)²
+            L2 penalty:             (λ / 2) * Σⱼ₌₁ᵖ wⱼ²
+
+        How coefficients are updated in Ridge Regression(L2)
+            Weights: ∂J/∂w = (1 / m) * Σᵢ₌₁ᵐ (ŷ⁽ⁱ⁾ - y⁽ⁱ⁾)x⁽ⁱ⁾ + λw
+            Bias:    ∂J/∂b = (1 / m) * Σᵢ₌₁ᵐ (ŷ⁽ⁱ⁾ - y⁽ⁱ⁾)
+
+L1+L2 Elastic Net
 
 """
 
@@ -669,4 +707,3 @@ Requirements on data to apply Linear Regression:
         Features should be on a comparable numeric scale.
 """
 
-  
