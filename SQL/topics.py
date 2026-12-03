@@ -7,7 +7,7 @@
     FROM
     WHERE
     DISTINCT 
-    ORDER BY
+    ORDER BY 
     LIMIT
     Aliases
     Arithmetic expressions
