@@ -30,7 +30,7 @@ Descriptive Statistics
     used to summarize, describe and understand data
 
 1. Distribution:
-    Distribution --> shows how values are spread in a dataset.
+    Distribution --> shows how values are spread out in a dataset.
     Example:
         Exam scores: 50, 60, 60, 70, 70, 70, 80, 90
             50 appears 1 time
