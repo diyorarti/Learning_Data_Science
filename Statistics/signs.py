@@ -40,4 +40,28 @@ df  = degrees of freedom
 
 ∈   = belong to
 ∉   = not belong to
+
+>   = greater than
+<   = less than
+≥   = greater than or equal to
+≤   = less than or equal to
+
+=   = equal to
+≠   = not equal to
+
+≈   = approximately equal to
+±   = plus or minus
+
+∈   = belongs to / is an element of
+∉   = does not belong to / is not an element of
+
+∞   = infinity
+
+→   = leads to / goes to
+↑   = increases
+↓   = decreases
+
+∝   = proportional to
+
+ΔR
 """

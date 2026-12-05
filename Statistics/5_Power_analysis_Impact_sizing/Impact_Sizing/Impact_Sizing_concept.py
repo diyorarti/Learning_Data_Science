@@ -17,7 +17,7 @@ B. Impact Sizing Framework
         - A/B Testing
         - Assumptions and Benchmarks
     6. Calculate Estimated Impact
-    7. Produce Impact Ranges
+    7. Produce Impact Ranges 
         - Conservative Scenario
         - Expected Scenario
         - Optimistic Scenario
@@ -99,6 +99,92 @@ The most important connection between these two concepts is the effect size:
     Power Analysis: determines how many observations are needed to detect that affect size
 """
 
-#
+# Business Impact vs Statistical Significance
 """
+Business Impact vs Statistical Significance
+    Statistical Significance: determines whether there is sufficient statistical evidence to reject null hypothesis and conclude 
+        that an observed effect is unlikely to be explained by random variation alone, under the assumptions of the test
+
+    Business Impact: measures how valuable an observed or expected affect is to the business in terms of revenue, profit
+        customer retention, cost savings or other business objectives.
+
+    An effect can be statistically significant but have very little business value, 
+    similarly an estimated effect can have substatial potential business value but lack sufficient statistcal evidence
+
+    We conduct an A/B test to determine whether a new checkout system increases the conversion rate
+    Hypothesis:
+        H₀: p_B - p_A = 0       p_value > α  Fail to Reject H₀
+        Hₐ: p_B - p_A ≠ 0       p_value ≤ α  Reject H₀
+        However, rejecting the null hypothesis doesn't tell us whether the improvement is large enough to 
+        justify implementing the new checkout system. That is where Business Impact becomes important.
+    
+    Business Impact:
+        Business Impact translates an estimated statistical effect into mesasurable business value.
+        For example:
+            Incremental Revenue = N * (p_B - p_A) * AOV 
+            Incremental Profit = Incremental Revenue - Incremental Costs
+        Data scientist should evaluate both statistical significance and business impact before recommending a business decision
+
+        
+    Example:
+        An E-commerce company wants to introduce a new checkout system to increase its converion rate
+        Business Information:
+            Monthly visitors                    200,000
+            Baseline conversion rate            5%
+            Average order value                 80$
+            Contribution margin                 40%
+            Monthly cost of the new system      10,000$
+            Significance level                  0.05
+
+        Scenario 1. Statistically Significant and valueable to the business
+            Suppose the A/B test produces the following results:
+                Control Conversion rate         5%
+                Treatment Conversion rate       6%
+                Absolute effect size            1 pp
+                P-value                         0.001
+                Statistically signifiacnt       Yes
+            Business Impact
+                Incremental monthly Revenue:    ΔR = 200,000 * (0.06 - 0.05) * 80 = $160,000
+                Incremental monthly Profit:     ΔP = 160,000 * 0.40 - 10,000 = 54,000
+
+        Scenario 2. Statistically Significant but not valuable to the business
+            A/B test results:
+                Control Conversion rate         5%
+                Treatment Conversion rate       5.5%
+                Absolute effect size            0.05 pp
+                P-value                         0.003
+                Statistically signifiacnt       Yes
+            Business Impact:
+                Incremental monthly Revenue:    ΔR = 200,000 * (0.0505 - 0.05) * 80 = $8,000
+                Incremental monthly Profit:     ΔP = 8,000 * 0.40 - 10,000 = -$6,800
+
+        Scenario 3. Not Statistically Significant but potentially valuable
+            A/B test results:
+                Control Conversion rate         5%
+                Treatment Conversion rate       5.8%
+                Absolute effect size            0.8 pp
+                P-value                         0.12
+                Statistically signifiacnt       No
+            Business Impact:
+                Incremental monthly Revenue:    ΔR = 200,000 * (0.058 - 0.05) * 80 = $128,000
+                Incremental monthly Profit:     ΔP = 128,000 * 0.40 - 10,000 = $41,200
+
+        Scenario 4. Neither statistically significant nor valuable
+            A/B test results:
+                Control Conversion rate         5%
+                Treatment Conversion rate       5.01%
+                Absolute effect size            0.01 pp
+                P-value                         0.76
+                Statistically signifiacnt       No
+            Business Impact:
+                Incremental monthly Revenue:    ΔR = 200,000 * (0.0501 - 0.05) * 80 = $1,600
+                Incremental monthly Profit:     ΔP = 1,600 * 0.40 - 10,000 = -$9,360
+
+    Minimum Business-Relevent Effect
+        Incremental Profit = N * Δp * AOV * CM - C
+            N = number of monthly visitors
+            Δp = Absolute conversion rate improvement
+            AOV = Average order value
+            CM = Contribution margin
+            C = Additional monthly cost
 """
