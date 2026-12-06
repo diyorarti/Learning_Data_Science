@@ -3,10 +3,13 @@
 """ 
 1. SQL Fundamentals
  ------------------------------------------------------------
+    SQL
+    Data types
+    SQL order
     SELECT
     FROM
     WHERE
-    DISTINCT 
+    DISTINCT  
     ORDER BY 
     LIMIT
     Aliases
