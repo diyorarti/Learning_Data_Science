@@ -57,7 +57,35 @@
 """
 
 # FUNDAMENTALS
+# Bias Definition
 """
 Bias Definition
-    
+    Bias is systematic error in data collection, sampling, measurement, analysis, or interpretatin that can lead to 
+    inaccurate or misleading conclusions about a population or a relationship.
+    Example: Customer Sactisfaction Survey
+        An E-commerce company has 10,000 customers and wants to estimate customer satifaction:
+        Customer satisfaction survey:
+            Actual population satisfaction: 60%  6000/10,000
+            Survey estimate:                85%  850/1000 respondents
+        What went wrong ?
+            Suppose the company sends its survey only to customers who recently left positive reviews.
+            These customers are more likely to be satisfied than the overall customer population.
+            Therefore, the survey systematically overrepresents satisfied customers. This is an example of selection bias.
+            The company might incorrectly conclude that 85% of all customers are satisfied, 
+            even though the actual population satisfaction rate is 60%.
+
+    Mathematical Defination of Bias:
+        Bias(θ̂) = E[θ̂] - θ
+            θ̂  = estimator of the population parameter 
+            E[θ̂] = expected value of the estimator across repeated samples
+            θ = true population parameter
+        Interpretation:
+            Bias(θ̂) = 0     Unbiased estimator
+            Bias(θ̂) > 0     Overestimates the parameter on average
+            Bias(θ̂) = 0     Underestimates the parameter on average
+"""
+
+# Bias vs Random Error
+"""
+
 """
