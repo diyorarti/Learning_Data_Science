@@ -614,7 +614,26 @@ L2 Regularization (Ridge Regulaization):
         Strong regularization may couse verfitting
 
 L1+L2 Elastic Net
-    Elastic Net 
+    Elastic Net Regression is regularization technique that combines L1(Lasso) and L2(Ridge) in a sinle Linear Regression model.
+        L1(Lasso):  set coeffcients exactly zero
+                    peforms feature selection
+                    selects only one from correlated features
+        L2(Ridge):  generally keeps coefficients nonzero
+                    stabilize correlated coefficients
+                    often distributes weight across correlated features
+        Lasso can remove unnecessary features, whereas Ridge can stabilize coefficients associated with correlated features.
+
+    Elastic Net takes both advantages:
+        1. Prevent overfitting by penalizing large coefficients.
+        2. Perform feature selection by shrinking some coefficients to exactly zero (L1).
+        3. Handle multicollinearity by stabilizing coefficients when predictors are highly correlated (L2).
+        4. Improve generalization by balancing model complexity and predictive accuracy.
+
+    Formula:
+        J(w, b) = (1 / (2m)) * Σᵢ₌₁ᵐ (y⁽ⁱ⁾ - ŷ⁽ⁱ⁾)² + λ₁ * Σⱼ₌₁ᵖ |wⱼ| + (λ₂ / 2) * Σⱼ₌₁ᵖ wⱼ²
+            half-MSE:       (1 / (2m)) * Σᵢ₌₁ᵐ (y⁽ⁱ⁾ - ŷ⁽ⁱ⁾)²
+            L1 penalty      λ₁ * Σⱼ₌₁ᵖ |wⱼ|
+            L2 Penalty      (λ₂ / 2) * Σⱼ₌₁ᵖ wⱼ²        
 """
 
 # Requirements on data to apply Linear Regression:
@@ -713,3 +732,11 @@ Requirements on data to apply Linear Regression:
         Features should be on a comparable numeric scale.
 """
 
+# Limitions
+"""
+
+"""
+
+# Common questions
+"""
+"""
