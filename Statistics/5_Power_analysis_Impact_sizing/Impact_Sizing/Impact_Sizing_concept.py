@@ -4,7 +4,8 @@ A. Fundamentals
     1. What is Impact Sizing?
     2. Impact Sizing vs Power Analysis
     3. Business Impact vs Statistical Significance
-    4. Opportunity Cost and Return on Investment (ROI)
+    4. Contribution Margin
+    5. Opportunity Cost and Return on Investment (ROI)
 
 B. Impact Sizing Framework
     1. Define the Problem and Business Objectives
@@ -85,14 +86,14 @@ decision or initiative before investing resources in implementing it.
             Incremental Revenue = R1 - R0 = 160,000
     
     Impact Sizing estimates, doesn't guarantee.
-        in the example above, the estimated additional revenue of 160,000 assumes that:
+        in the example above, the estimated additional revenue of $160,000 assumes that:
             the conversion rate actually increases from 5% to 6%
             the number of monthly visitors remains constant
             the average order value remains unchanged
             other business conditions remain unchanged
 """
 
-# Impact Sizing vs. Power Analysis
+# Impact Sizing vs Power Analysis
 """
 The most important connection between these two concepts is the effect size:
     Impact Sizing: helps determine what effect size would be meaningful from a business perspective
@@ -187,4 +188,60 @@ Business Impact vs Statistical Significance
             AOV = Average order value
             CM = Contribution margin
             C = Additional monthly cost
+"""
+
+# Contribution Margin
+"""
+Contribution Margin is the amount of revenue remaining after subtracting variable costs. It represents the amount 
+available to cover fixed costs anf generate profit.
+    Formulas:
+        Contribution Margin (CM):            CM = Revenue - Variable Costs
+        Contribution Margin Ratio (CMR):     CMR = (Revenue - Variable Costs) / Revenue
+        Contribution Margin Percentage(CMP): CM% = (Revenue - Variable Costs) / Revenue * 100
+
+    Fixed Costs and Variable Costs
+        Fixed Costs: Costs that remain constant within a relevant activity range
+            examples: Office rent, Employee salaries, Fixed Software subscriptions, Office insurance
+        Variable Costs: Costs that change with production or sales volume
+            examples: Product manufacturing, Packaging, Delivery costs per order, Transaction fees
+        
+        Real World Example:  
+            An E-commerce company sells a product for $100
+                Selling price               $100
+                Prodict purchasing cost     $45
+                Delivery cost               $10
+                Packaging cost              $5
+                Total variable costs        $60
+            Contribution Margin:            CM = $100 - $60 = $40
+            Contribution Margin Ratio:      CMR = ($100 - $60) / $100 = 0.40 
+            Contribution Margin Ratio:      CMR = ($100 - $60) / $100  * 100 = 40%
+            result:
+                Variable Costs:      60% or $60
+                Contribution Margin: 40% or $40
+"""
+
+# Opportuniry Cost and Return on Investment (ROI)
+"""
+Opportunity Cost and Return on Investment (ROI) are two fundamental business concepts used in Impact Sizing
+to evaluate business opportunities, prioritize projects, and allocate limited resources efficiently.
+    Opportunity Cost(OC): What business value would we sacrifice by choosing one opportunity instead of another ?
+    Return on Inverstment(ROI): How much financial benefit would we generate relative to the cost of an investment ?
+
+    Opportunity Cost(OC)
+        Opportunity Cost is the value of the next-best alternative that is forgone when making a decision.
+        Companies have limited resources including money, time, employees, engineering capacity, and computing infrastructure.
+        Therefore, choosing one project ofen means sacrificing another potentially valuable project.
+        Example:
+            An E-commerce company has three potiential projects:
+                A. Improve checkout system	        $54,000
+                B. Develop recommendation system	$35,000
+                C. Improve search functionality	    $20,000
+            Selectect Project:                  A. Improve checkout system	        $54,000
+            Next-best alternative:              B. Develop recommendation system	$35,000
+            Opportunity Cost:                   OP = $35,000
+            Return from selected project:       $54,000
+            Advante over next-best alternative: $19,000
+        
+    Return on Investment(ROI)
+        
 """

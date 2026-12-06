@@ -607,8 +607,14 @@ L2 Regularization (Ridge Regulaization):
             Weights: ∂J/∂w = (1 / m) * Σᵢ₌₁ᵐ (ŷ⁽ⁱ⁾ - y⁽ⁱ⁾)x⁽ⁱ⁾ + λw
             Bias:    ∂J/∂b = (1 / m) * Σᵢ₌₁ᵐ (ŷ⁽ⁱ⁾ - y⁽ⁱ⁾)
 
-L1+L2 Elastic Net
+    Disadvantages:
+        Does not automatically select featurs
+        Introduces bias
+        Sensitive to feature scaling
+        Strong regularization may couse verfitting
 
+L1+L2 Elastic Net
+    Elastic Net 
 """
 
 # Requirements on data to apply Linear Regression:
