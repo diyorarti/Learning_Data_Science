@@ -1,0 +1,138 @@
+# Experimentation
+"""
+A. Experimentation Fundamentals
+    1. What is Experimentation?
+    2. Why Companies Run Experiments
+    3. Correlation vs Causation
+    4. Randomized Controlled Experiments
+    5. A/B Testing
+        - Control Group (A)
+        - Treatment Group (B)
+        - A/B/n Testing
+    6. A/A Testing
+    7. Experimental vs Observational Studies
+
+B. Define Business Problems and Metrics
+    1. Define the Problem and Business Objectives
+    2. Understand the User Journey
+    3. Identify the Target Population and User Segments
+    4. Define the Experiment's Success Criteria
+    5. Identify Key Performance Indicators (KPIs)
+        - North Star Metrics
+        - Primary Success Metrics
+        - Guardrail Metrics
+        - Secondary Metrics
+    6. Establish Baseline Metrics
+
+C. Experimental Design and Randomization
+    1. Define Control and Treatment Variations
+    2. Select the Unit of Randomization
+        - User-level
+        - Session-level
+        - Device-level
+        - Cluster-level
+    3. Random Assignment and Traffic Allocation
+    4. Define Triggering and Eligibility Criteria
+    5. Unit of Randomization vs Unit of Analysis
+    6. Independence and SUTVA
+    7. Experiment Design Bias
+        - Selection Bias
+        - Contamination Between Groups
+        - Confounding Variables
+
+D. Statistical Planning
+    1. Formulate Hypotheses
+        - Null Hypothesis (H₀)
+        - Alternative Hypothesis (H₁)
+    2. Choose the Appropriate Statistical Test
+        - Z-test
+        - T-test
+        - Chi-square Test
+        - ANOVA
+    3. Determine Significance Level (α)
+    4. Determine Statistical Power (1 - β)
+    5. Define Minimum Detectable Effect (MDE)
+    6. Calculate Required Sample Size
+    7. Estimate Experiment Duration
+    8. Plan Traffic Ramp-up Strategy
+
+E. Running and Monitoring Experiments
+    1. Implement Random Assignment
+    2. Define Event Tracking and Data Collection
+    3. Validate Experiment Setup with A/A Testing
+    4. Launch the Experiment
+    5. Monitor Experiment Health
+        - Sample Ratio Mismatch (SRM)
+        - Missing or Inconsistent Data
+        - Assignment and Exposure Errors
+    6. Monitor Guardrail Metrics
+    7. Apply Predefined Stopping Rules
+    
+F. Analyzing Experiment Results
+    1. Prepare and Validate Experiment Data
+    2. Calculate Metrics for Control and Treatment
+    3. Calculate Treatment Effect
+        - Absolute Difference
+        - Relative Lift
+    4. Perform Hypothesis Testing
+        - Test Statistic
+        - P-value
+        - Statistical Significance
+    5. Calculate Confidence Intervals
+    6. Statistical vs. Practical Significance
+    7. Analyze Secondary and Guardrail Metrics
+    8. Segment Analysis and Heterogeneous Effects
+    9. Intention-to-Treat vs. Triggered Analysis (Basic Understanding)
+
+G. Common Pitfalls in A/B Testing
+    1. Peeking and Early Stopping
+    2. Multiple Comparisons Problem
+        - Bonferroni Correction
+        - False Discovery Rate (FDR)
+    3. Sample Ratio Mismatch (SRM)
+    4. Novelty Effects
+    5. Seasonality and External Factors
+    6. Selection Bias and Confounding
+    7. Network Effects and Interference
+    8. Incorrect Metric Interpretation
+
+H. Decision-Making and Recommendations
+    1. Evaluate Experiment Results
+    2. Estimate Business Impact
+        - Incremental Conversions
+        - Incremental Revenue
+        - Return on Investment (ROI)
+    3. Evaluate Trade-offs and Guardrail Metrics
+    4. Account for Risk and Uncertainty
+    5. Make the Launch Decision
+        - Launch
+        - Do Not Launch
+        - Iterate and Retest
+        - Collect More Evidence
+    6. Communicate Results to Stakeholders
+    7. Document Experiment Findings
+
+I. Alternatives to A/B Testing
+    1. When A/B Testing Is Not Appropriate
+        - Low Traffic
+        - Technical Limitations
+        - Complex User Behavior
+        - Ethical Constraints
+    2. Introduction to Observational Causal Inference
+    3. Propensity Score Matching
+    4. Difference-in-Differences (DiD)
+    5. Instrumental Variables (IV)
+    6. Synthetic Control Methods
+    7. Choosing an Appropriate Alternative
+
+J. Practical Projects and Interview Cases
+    1. End-to-End A/B Testing with Python
+    2. Experiment Data Analysis with SQL
+    3. E-commerce Checkout Conversion Experiment
+    4. Subscription Pricing or Promotion Experiment
+    5. Product Engagement Experiment
+    6. Communicating Findings in an Experiment Report
+    7. Solving Experimentation Interview Questions Using the 8-Step Framework
+"""
+
+# 
