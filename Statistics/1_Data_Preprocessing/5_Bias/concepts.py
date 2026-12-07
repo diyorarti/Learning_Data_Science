@@ -87,5 +87,7 @@ Bias Definition
 
 # Bias vs Random Error
 """
+Random Error is the unpredictable variation an statistical estimates that occurs due to chance, 
+even when data collect and analysis are unbiased.
 
 """
