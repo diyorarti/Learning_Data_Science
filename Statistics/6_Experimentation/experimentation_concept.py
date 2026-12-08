@@ -135,4 +135,52 @@ J. Practical Projects and Interview Cases
     7. Solving Experimentation Interview Questions Using the 8-Step Framework
 """
 
+# EXPERIMENTATION FUNDAMENTALS
+# What is Experimentation 
+"""
+Experimentation 
+    Experimentationis a systematic prodess of deliberately changing one or more variables under controlled conditions and 
+    observing their effects on an outcome to determine whether a couse-and-effect relationship exits.
+In data science, 
+    experimentation helps companies evaluate whether a new feature, product, strategy or 
+    business decision acually causes an improvement in a particular metric.
+The main purpoase
+    purpose is to answer the question: Does chaning X cause a change in Y ?
+        X (Independent Variable): The variable we deliberately change.
+        Y (Dependent Variable): The outcome we measure.
+
+    Example:
+        An E-commerce company currenly has a checkout page with a five-step checkout process. The product manager believes that
+        reducing the checkout process from five to two steps will increase the purchase conversion rate.
+        Business Question: Does simplifying the checkout process increase the purchase conversion rate ?
+        Independent Varianle (X)            Checkout page design
+        Dependent variable (Y)              Purchase conversion rate
+        Control Group (A)                   Existing five-step checkout
+        Treatment Group (B)                 New two-step checkout
+        Business objective                  Increase the number of purchases
+        
+        Conducting an Experiment:
+            Eligible population             20,000
+            Control Group (A)               10,000
+            Treatment Group (B)             10,000
+
+        Results:
+            Metric	            Control (A)	    Treatment (B)
+            Customers	        10,000	        10,000
+            Purchases	        1,000	        1,200
+            Conversion rate	    10%	            12%
+            Absolute Difference: Δ CR_B - CR_A = 2 pp
+            Relative Improvemnt: Relative_Lift = (CR_B - CR_A) / CR_A = (0.12 - 0.10) / 0.10 = 20%
+
+    As a Data scientist, we must determin:
+        Was the experiment designed and conducted correctly ?
+        is the improvement statistically significant ?
+        What is the confidence interval of the treatment effect ?
+        is the improvement practically significant ?
+        What is the expected financial impact ?
+        Does the new checkout process negatively affect other important metrics ?
+"""
+
 # 
+"""
+"""
