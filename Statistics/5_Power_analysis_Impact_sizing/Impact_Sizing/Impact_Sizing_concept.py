@@ -275,8 +275,73 @@ to evaluate business opportunities, prioritize projects, and allocate limited re
 
 
 
-
 # IMPACT SIZING FRAMEWORK
 # Define the Problem and Business Objectives
 """
+Defining the Problem and business objectives is the process of clearly understanding 
+    business problem
+    the proposed change
+    the desired business outcome
+    score of analysis 
+
+    Example:
+        Problem Statement:
+            THe product manager says "We have noticed that many customers abandon their shopping carts during checkout.
+            We are considering introducing a simpler checkout system. Can you estimate whether this change would be 
+            worth implementing ?
+
+        E-Commerce customer Journey:
+            Vistis Website      200,000   
+            view products       120,000  
+            add to card         40,000
+            start checkout      25,000
+            complete purchase   10,000 
+            Abondan checkout    15,000  
+
+        Understading the business Problem:
+            1.Business Problem  | Proposed solution | Business Objective
+                Business problem    what is currently going wrong ?         60% of customers who start checkout abandon it 
+                Proposed solution   What change could solve the pronlem?    Introduce a simple checkout system
+                Business objective  What does the company want to achieve?  Increase revenue and profitablity
+
+            2.Clarifiying questions:
+                Business Probelem: 
+                    What problem is the company experiencing ?
+                    Why is this problem important ?
+                    Which customers are affected ?
+                    What are the potential causes of the problem ?
+                    What happens if the company does nothing ?
+
+                Business Objective:
+                    Is the primary goal to increase revenue ?
+                    Is the primary goal to increase profit ?
+                    Is the company trying to reduce costs ?
+                    Is the company trying to improve customer retention ?
+                    Is the company trying to improve customer satisfaction ?
+                
+                Proposed change:
+                    What exactly will be changed ?
+                    How is the change expected to improve business performance ?
+                    Which customers will receive the change ?
+                    What resources will required ?
+                    Are these alternative solutions ?
+                
+                Scope of the analysis:
+                    Which countries of markets should be included ?
+                    Which customers segments should be included ?
+                    Which platforms should be included (website, mobile application)?
+                    What time period should be considered ?
+                    Are there budget or operation constraints ?
+
+                Expected Output:
+                    Estimated incremental revenue 
+                    Estimated incremental profit 
+                    Estimated cost savings
+                    Estimated additional customers 
+                    Expected ROI
+"""
+
+# 
+"""
+
 """
