@@ -734,9 +734,20 @@ Requirements on data to apply Linear Regression:
 
 # Limitions
 """
-
+Limitation	                                    Main problem
+Assumes linear relationships	                Cannot automatically learn complex nonlinear patterns
+Sensitive to outliers	                        Extreme observations can significantly affect coefficients
+Multicollinearity	                            Correlated features can make coefficients unstable
+Overfitting	                                    Too many features may cause poor generalization
+Underfitting	                                A simple linear model may fail to capture complex patterns
+Feature engineering dependency	                Cannot automatically discover nonlinear interactions
+Poor extrapolation	                            Predictions outside the training range can be unreliable
+Sensitivity to data distribution changes	    Performance may deteriorate when real-world relationships change
+Unbounded predictions	                        Can produce impossible values, such as negative prices
+Sensitivity to irrelevant features and noise	Unnecessary predictors may increase variance
 """
 
 # Common questions
 """
+
 """
