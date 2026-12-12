@@ -220,9 +220,7 @@ Requirements
     5. Similar scales
     6. Independence
 
-Limitions:
-
-Common questions:
+Limitions
 """
 
 # Training Methods
@@ -747,7 +745,3 @@ Unbounded predictions	                        Can produce impossible values, suc
 Sensitivity to irrelevant features and noise	Unnecessary predictors may increase variance
 """
 
-# Common questions
-"""
-
-"""
