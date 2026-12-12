@@ -9,36 +9,43 @@ and what operation can be performed on that value.
 
     Exact decimal:
         stores exact decimal values. 
-        NUMERIC(precision, scale), DECIMAL(precision, scale)
-        NUMERIC, 
-        DECIMAL
+            NUMERIC(precision, scale)
+            DECIMAL(precision, scale)
 
     Floating-point:
         stores approximate numerical values
-        REAL                 storage:4bytes  -  6 decimal digits
-        DOUBLE PRECISION     storage:8bytes  -  15 decimal digits
-        FLOAT                storage:4 or 8 bytes	Depends on binary precision
+        REAL                 storage:4bytes             6 decimal digits
+        DOUBLE PRECISION     storage:8bytes             15 decimal digits
+        FLOAT                storage:4 or 8 bytes	    Depends on binary precision
 
     Charactar
         stores text and strings
-        CHAR, 
-        VARCHAR, 
-        TEXT
+            CHAR(n):       Fixed-length character string (n number characters)
+            VARCHAR(n):    Variable-length string with a maximum lentg (n represents maximum number of characters)
+            VARCHAR:       Variable-length string without a specified limit
+            TEXT:          Variable-length string without a specified limit
 
     Boolean
         BOOLEAN
 
-    Date and time	         
-        DATE, 
-        TIME, 
-        TIMESTAMP, 
-        TIMESTAMPTZ, 
-        INTERVAL
+    Date and time:
+        DATE            2026-12-03              stores only the calendar date
+        TIME            10:30:45                stores only the time of a day without a date
+        TIMESTAMP       2026-12-03 10:30:45     stores date and time together without timezone
+        TIMESTAMPTZ     2026-12-03 10:30:45+01  stores date and time together with timezone
+        INTERVAL        30 days                 stores a duration of time
 
-    Auto-incrementing	     
-        SMALLSERIAL, 
-        SERIAL, 
-        BIGSERIAL
+    Auto-incrementing	
+        these automatically generate integer values using sequences     
+            SMALLSERIAL         SMALLINT        2 bytes
+            SERIAL              INTEGER         4 bytes
+            BIGSERIAL           BIGINT          8 bytes
+        example usage
+        "CREATE TABLE customers (
+                customer_id SERIAL PRIMARY KEY,
+                full_name VARCHAR(100)
+            );
+        "
 
     Binary
         BYTEA, 
