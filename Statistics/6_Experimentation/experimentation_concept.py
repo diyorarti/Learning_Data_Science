@@ -2,15 +2,14 @@
 """
 A. Experimentation Fundamentals
     1. What is Experimentation?
-    2. Why Companies Run Experiments
-    3. Correlation vs Causation
-    4. Randomized Controlled Experiments
-    5. A/B Testing
+    2. Correlation vs Causation
+    3. Randomized Controlled Experiments
+    4. A/B Testing
         - Control Group (A)
         - Treatment Group (B)
         - A/B/n Testing
-    6. A/A Testing
-    7. Experimental vs Observational Studies
+    5. A/A Testing
+    6. Experimental vs Observational Studies
 
 B. Define Business Problems and Metrics
     1. Define the Problem and Business Objectives
@@ -181,6 +180,37 @@ The main purpoase
         Does the new checkout process negatively affect other important metrics ?
 """
 
-# 
+# Correlation vs Causation
 """
+Correlation is a statistical relationship between two variables, indicating how they tend to change together.
+    when two variables are correlated, changes in one variable are associated with changes in another variable.
+    However, this doesn't necessarily mean that one variable causes the other to change.
+    There are three common types of linear correlation:
+        Positive correlation        as X increases, Y tends to increase             Advertising expenditure and sales
+        Negative correlation        as X inncreases, Y tends to decrease            Product price and demand
+        Zero correlation            no linear relationship between X and Y          Customer ID and product amount
+
+Causation is a cause-and-effect relationship in which a change in one variable directly or 
+    indirectly causes a change in another variable.
+    In causation, manipulating the independent variable produces a change in the dependent variable.
+    example:
+        an e-commerce company simplifies its checkout process from five steps to two steps
+        if this change causes more customers to complete their purchases, there is a causal relationship between checkout design 
+        and purchase conversion rate.
+        Variable	                Description
+        Independent variable (X)	Checkout design
+        Dependent variable (Y)	    Purchase conversion rate
+        Cause	                    Simplifying the checkout process
+        Effect	                    Increasing the conversion rate
+
+Why correlation doesn't imply causation
+    there are several reasons whhy two variables may be correlated without having the assumed causal relationship
+        1. Confounding variables
+            a confouding variable is third variable that influences both the treatment or explanatory variable and the outcome 
+            potentially distorting their estimated causal relationship.
+            example:
+                correlated variables: ice-cream sales and swimming accidents
+                confouding variavle:  high temperature
+
+        
 """
