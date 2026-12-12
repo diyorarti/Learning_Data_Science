@@ -341,7 +341,33 @@ Defining the Problem and business objectives is the process of clearly understan
                     Expected ROI
 """
 
-# 
+# Identify Key Performance Indicators (KPIs)
 """
+A key Performance Indicator (KPI) is a measurable metric used to evaluate how effectively a company,
+department, project, or business initiative is achieving a specific business objective.
+    KPIs help data scientists answer questions such as:
+        1. How is the business currently performing ?
+        2. Are we achieving our business objectives ?
+        3. Has the proposed change improved business performance ?
+        4. How much business value has the change generated ?
+        5. Has the proposed change negatively affected other ares of the business ?
 
+    Metric vs Key Performance Indicator
+        every KPI is a metric but not every metric is a KPI.
+        Metric: a quantitative measurement used to describe or monitor a particular aspect of business performance
+        KPI: a metric that is directly associated with an important business objective
+        example:
+            A company's primary objective is to increase profitablity:
+            Metric                      classification fo the objective
+            Number of page views        General metric
+            Number of Button clicks     General metric
+            Average session duration    General metric
+            Conversion rate             KPI
+            Revenue                     KPI
+            Operating profit            KPI
+            the classification depends on the business objective. for a social media company focused on customer engagement
+            session duration might be an important KPI.
+
+    Types of KPIs:
+        North Star Metirc
 """
