@@ -139,7 +139,7 @@ class LogisticRegressionFromScratch:
         self.errors = []
     
     def fit(self, X, y):
-        n_samples, n_features = X.shape
+        n_samples, n_features = X.shape 
 
         self.weights = np.zeros(n_features)
         self.bias = 0
