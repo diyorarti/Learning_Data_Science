@@ -87,7 +87,34 @@ Bias Definition
 
 # Bias vs Random Error
 """
-Random Error is the unpredictable variation an statistical estimates that occurs due to chance, 
+Random Error(Sampling Variability) is the unpredictable variation an statistical estimates that occurs due to chance, 
 even when data collect and analysis are unbiased.
+    It causes estimates to fluctuate around their expected value.
+    It can arise because different random samples contain different observations
+    Increasing the sample size generally reduces random sampling error.
+    
+    Mathematical Comparisation:
+        θ̂ - θ = (E[θ̂] - θ) + (θ̂ - E[θ̂]) 
+            Bias:           E[θ̂] - θ)
+            Random Error:   θ̂ - E[θ̂]
+            Estimator:      θ̂ 
+            Expected value of estimator: E[θ̂]
+            true population parameter:   θ    
+
+    Practical example:
+        e-commerce company's actual average customer speding is $100.
+        A data scientist collects a sample of 100 customers to estimate average spending.
+            Scenario A: Random Error:
+                Sample-1    $97
+                Sample-2    $103
+                Sample-3    $98
+            Scenario B: Bias:
+                Sample-1    $145
+                Sample-2    $155
+                Sample-3    $135
+"""
+
+# Bias vs Variance
+"""
 
 """
