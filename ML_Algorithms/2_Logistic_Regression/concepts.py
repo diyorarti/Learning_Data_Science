@@ -1,3 +1,4 @@
+# Coursera
 """
 Motivation (1)
 Logistic Regresion (2)
@@ -114,6 +115,14 @@ _cost function with Regularization (9):
 
         
 """
+
+
+# Exponent 
+"""
+
+"""
+
+
 
 import numpy as np
 
