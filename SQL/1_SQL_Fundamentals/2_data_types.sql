@@ -47,13 +47,18 @@ and what operation can be performed on that value.
             );
         "
 
-    Binary
+    Binary:
         BYTEA, 
         BIT, 
         VARBIT
 
     Unique identifiers	    
-        UUID
+        UUID stands for Universally Unique Identifier, it stores a 128-bit identifier
+        example
+        "CREATE TABLE users (
+            user_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+            full_name VARCHAR(100)
+        );"
 
     Semi-structured	         
         JSON, 
@@ -61,10 +66,40 @@ and what operation can be performed on that value.
         XML
 
     Collections
-        ARRAY
+        ARRAY allows a column to store multiple values of the same data type
+        example
+        "CREATE TABLE students (
+            student_id INTEGER,
+            subjects TEXT[],
+            grades INTEGER[]
+        );"
+        "INSERT INTO students
+        VALUES (
+            1,
+            ARRAY['SQL', 'Python', 'Statistics'],
+            ARRAY[95, 90, 85]
+        );"
 
     Enumerated	             
-        ENUM
+        ENUM is an enumurated data type restricts a column to a predefined set of values
+        "
+        CREATE TYPE order_status AS ENUM (
+            'pending',
+            'processing',
+            'completed',
+            'cancelled'
+        );
+        "
+        "
+        CREATE TABLE orders (
+            order_id INTEGER,
+            status order_status
+        );
+        "
+        Valid value
+        "INSERT INTO orders VALUES (1, 'completed');"
+        Invalid value
+        "INSERT INTO orders VALUES (2, 'unknown');"
 
     Range
         INT4RANGE, 
