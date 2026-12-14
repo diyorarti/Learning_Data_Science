@@ -10,7 +10,9 @@ A. Experimentation Fundamentals
         - A/B/n Testing
     5. A/A Testing
     6. Experimental vs Observational Studies
-
+"""
+# B
+"""
 B. Define Business Problems and Metrics
     1. Define the Problem and Business Objectives
     2. Understand the User Journey
@@ -210,7 +212,55 @@ Why correlation doesn't imply causation
             potentially distorting their estimated causal relationship.
             example:
                 correlated variables: ice-cream sales and swimming accidents
-                confouding variavle:  high temperature
+                confouding variavle:  high temperature        
+"""
 
-        
+# Randomized Controlled Experiments
+"""
+A randomized Controlled Experiment (RCT) is an experiment method in which participants are randomly assigned to different groups
+to evaluate the causal effect of a treatent or intervention on an outcome.
+    Typically, participants are assigned to two groups:
+        Control Group:      receives the existing condition, standard treatment, or no intervention
+        Treatment Group:    receives the new condition, feature or intervention
+
+    Example: An e-commerce company wants to determine whether offering a 10% discount increase the purchase conversion rate
+        Business objective          Increase purchase
+        Experimental Unit           Individual customer 
+        Independent variable (X)    Whether a coupon is offered
+        Dependent variable (Y)      Whether a customer makes a purchase
+        Control group (A)           Customers without a coupon
+        Treatment group (B)         Customers receiving a coupon
+        Primary Metric              Purchase conversion rate
+
+        We randomly assign 20,000 eligible customers to two groups: Control Group and Treatment Group
+        after runnning the experiment, we obtain the following hypothetical results:
+        Metric	                Control (A)	        Treatment (B)
+        Total customers	        10,000	            10,000
+        Customers purchasing	1,000	            1,200
+        Conversion rate	        10%	                12%
+        The coupon increased the estimated conversion rate by 2 percentage points, equivalent to a relative lift of 20%.
+    
+    Randomization is important:
+        suppose our customer population consists of two types of customers:
+            - Loyal customers who frequently purchase products.
+            - Regular customers who purchase products less frequently.
+        Scenario 1: Without randomization :
+            Customer type	    Control group	Treatment group
+            Loyal customers	    20%	            80%
+            Regular customers	80%	            20%
+            The treatment group already contains more customers who are likely to purchase products.
+            If the treatment group achieves a higher conversion rate, we cannot easily determine 
+            whether this improvement was caused by the discount coupon or customer loyalty.
+            Problem: Confounding Bias
+        Scenario 2: With randomization :
+            Customer type	    Control group	Treatment group
+            Loyal customers	    50%	            50%
+            Regular customers	50%	            50%
+            Randomization helps balance both observed and unobserved customer characteristics, including age, 
+            income, purchasing history, customer loyalty, purchasing intent, and previous spending.
+"""
+
+# A/B Testing
+"""
+
 """

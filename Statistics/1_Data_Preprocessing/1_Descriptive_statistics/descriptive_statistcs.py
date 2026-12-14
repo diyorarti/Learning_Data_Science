@@ -43,7 +43,7 @@ Descriptive Statistics
 2. Normal Distribution:
     Methods to know whether data is normally distributed: 
         1. Histogram:
-            Normla-Distributed: █
+            Normal-Distributed: █
                               █ █ █
                             █ █ █ █ █
                           █ █ █ █ █ █ █
@@ -133,9 +133,9 @@ Descriptive Statistics
                                   Simple: Most Values are high, a few values are very low
                                   Example: exam scores, product ratings
                                   Frequency |              █
-                                            |            █████
-                                            |          ████████
-                                            |________███████████______Values
+                                            |            ████
+                                            |          ███████
+                                            |________██████████______Values
 
     3. Symmetric: 
                    Frequency|
@@ -159,7 +159,7 @@ Descriptive Statistics
             Kurtosis Value > 3           → Leptokurtic heavy tails, more extreme values/outliers
             Kurtosis Value < 3           → Platykurtic light tails, fewer extreme values/outliers
 
-    2. Fisher/Excess Kurtosis Kurtosis 
+    2. Fisher/Excess Kurtosis  
         NOTE: Pandas .kurt/.kurtosis function retuns Fisher Kurtosis
         Fisher kurtosis = Pearson kurtosis - 3
         Interpretation:

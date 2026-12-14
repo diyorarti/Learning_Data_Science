@@ -369,5 +369,50 @@ department, project, or business initiative is achieving a specific business obj
             session duration might be an important KPI.
 
     Types of KPIs:
-        North Star Metirc
+        North Star Metirc: measures the company's core long-term value creation 
+            it is a high-level metric that reflects the core value a company delivers to its 
+            customers and supports its long-term sustainable growth
+            Hypothetical examples for different business models:
+                E-commerce          monthly successfully fulfilled orders
+                Video streaming     weekly meaningful viewing hours
+                Music streaming     weekly active listeners
+                Ride-sharing        weekly completed rides
+                Online education    weekly completed lessons 
+                Food delivery       monthly successfully delivered orders
+            A north star metric provides overall strategic direction for the company
+
+        Primary Success Metric: measures whether a particular initiative achieves its main objective
+            It is the main metric used to evaluate whether a proposed change, project, or experiment achieves its primary objective
+            example: e-commerce company wants to introduce a simpler checkout system:
+                Business problem                    high checkout abandonment
+                Proposed solution                   simplified checkout system
+                Primary experiment metric           website conversion rate
+                Primary financial impact metric     Incremental operating profit 
+                
+        Secondary Metrics: measures additional benefits and help explain the primary results
+            it is additional metric to evaluate other effects of the proposed change and understand why the primary metric 
+            improved   or deteriored
+            example: e-commerce checkout system
+                Secondary Metric                    Purpose
+                Checkout completion rate            Measure checkout effectiveness
+                Checkout abandonment rate           Measure customer drop-off
+                Average checkout time               Measure checkout efficiency
+                Average order value                 Measure customer spending
+                Customer satisfaction score         Measure customer experience 
+
+        Guardrail Metrics: ensure that improvements do not come at an unacceptable cost elsewhere
+            it is a metric used to ensure that improving the primary success metric doesn't negatively affect other 
+            important areas of the business beyond acceptable limits.
+            Suppose, e-commerce company introduces a one-click checkout sytems.
+            The conversion rate increases, but customers accidentally purchase products and request refunds more frequently.
+            Although the primary experiment metric improved, the guardrail metric deteriorated significantly in magnitude.
+            The company should investigate the increase in refunds before implementing the new checkout system.
+            Common guardrail metrics: 
+                refund rate, 
+                cancellation rate, 
+                customer complaints, 
+                payment failure rate, 
+                application latency, 
+                fraud rate,
+                customer churn rate
 """
