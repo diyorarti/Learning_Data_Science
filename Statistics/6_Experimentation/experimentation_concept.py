@@ -5,11 +5,7 @@ A. Experimentation Fundamentals
     2. Correlation vs Causation
     3. Randomized Controlled Experiments
     4. A/B Testing
-        - Control Group (A)
-        - Treatment Group (B)
-        - A/B/n Testing
-    5. A/A Testing
-    6. Experimental vs Observational Studies
+    5. Experimental vs Observational Studies
 """
 # B
 """
@@ -261,6 +257,47 @@ to evaluate the causal effect of a treatent or intervention on an outcome.
 """
 
 # A/B Testing
+"""
+A/B testing is a randomized controlled experimental method in which two versions of a product, feature or business 
+strategy are compared to determine whether one performs better than the other based on predefined metrics.
+Participants are randomly assigned to two groups:
+    Control Group (A):   Receives the existing version
+    Treatment Group (B): Receives the new or modified version
+
+    example:
+        An E-commerce company believes that simplifying its checkout process from five steps to two steps will increase 
+        purchase conversion rate.
+        Instead of immediately replacing the existing checkout process, the company conducts an A/B test
+            Eligible customers      20,000 
+            Control Group           10,000      5-steps chechout        conversion rate 10%
+            Treatment Group         10,000      2-steps checkout        conversion rate 12%
+        Experiment component	        Description
+        Business objective	            Increase purchases
+        Business hypothesis	            Simplifying checkout increases conversion
+        Experimental unit	            Individual customer
+        Independent variable (X)	    Checkout page design
+        Dependent variable (Y)	        Whether a customer completes a purchase
+        Control group (A)	            Existing five-step checkout
+        Treatment group (B)	            New two-step checkout
+        Primary metric	                Purchase conversion rate
+        A/B test results:
+            Metric	                    Control (A)	            Treatment (B)
+            Total customers	            10,000	                10,000
+            Customers purchasing	    1,000	                1,200
+            Customers not purchasing	9,000	                8,800
+            Conversion rate	            10%	                    12%
+
+    Examples for Control Group and Treatment Group
+        Experiment	                Control (A)	                Treatment (B)
+        Checkout redesign	        Five-step checkout	        Two-step checkout
+        Discount campaign	        No coupon	                10% discount coupon
+        Email marketing	            Generic email	            Personalized email
+        Pricing experiment	        $100	                    $90
+        Recommendation system	    Existing model	            New ML model
+        Website optimization	    Existing page	            Optimized page
+"""
+
+# Experimental vs Observational Studies
 """
 
 """
