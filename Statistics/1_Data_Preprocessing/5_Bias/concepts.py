@@ -2,8 +2,6 @@
 """
 1. Fundamentals
     Bias Definition
-    Bias vs Random Error
-    Bias vs Variance
     Sample Representativeness
     Sources of Bias
 
@@ -85,36 +83,36 @@ Bias Definition
             Bias(θ̂) = 0     Underestimates the parameter on average
 """
 
-# Bias vs Random Error
+# Sample Representativeness
 """
-Random Error(Sampling Variability) is the unpredictable variation an statistical estimates that occurs due to chance, 
-even when data collect and analysis are unbiased.
-    It causes estimates to fluctuate around their expected value.
-    It can arise because different random samples contain different observations
-    Increasing the sample size generally reduces random sampling error.
-    
-    Mathematical Comparisation:
-        θ̂ - θ = (E[θ̂] - θ) + (θ̂ - E[θ̂]) 
-            Bias:           E[θ̂] - θ)
-            Random Error:   θ̂ - E[θ̂]
-            Estimator:      θ̂ 
-            Expected value of estimator: E[θ̂]
-            true population parameter:   θ    
+Sample representativeness refers to how well a sample reflects the relevant characteristics of the population from
+which it was selected.
+    Representative Sample:      A sample that adequately reflects the relevant characteristics of the target population
+    Non-Representative Sample:  A sample that differs systematically from the target population in ways that may discort statistical estimates
 
-    Practical example:
-        e-commerce company's actual average customer speding is $100.
-        A data scientist collects a sample of 100 customers to estimate average spending.
-            Scenario A: Random Error:
-                Sample-1    $97
-                Sample-2    $103
-                Sample-3    $98
-            Scenario B: Bias:
-                Sample-1    $145
-                Sample-2    $155
-                Sample-3    $135
+    Pratical Example:
+        The true populatiin contains: Population size 10,000,  60% regular customers and 40% premium customers
+        Sample-1: Representative Sample:
+            sample size = 1000      60% regular customers      40% premium customers
+        Sample-2: Non-Representative Sample:
+            sample size = 1000      30% regular customers      70% premium customers
+
+    How to evaluate Sample Representativeness
+        1. Define the target population: 
+            Identify the group you want to make conclusions about, such as all active customers in Poland.
+        2. Identify important characteristics: 
+            For example: age, customer type, region, spending level, subscription duraction
+        3. Compare sample and population distribution: 
+            Check proportions for categorical variables and means, medians, or distributions for numerical variables.
+        4. Investigate significant differences.
+            Use descriptive statistics, visualizations, standardized differences, and appropriate statistical tests.
+        5. Assess possible sources of bias. 
+            Look for undercoverage, self-selection, nonresponse, and other selection mechanisms.
+
+    A common misconception is that increasing sample size automatically makes the sample representative.
 """
 
-# Bias vs Variance
+#
 """
 
 """
