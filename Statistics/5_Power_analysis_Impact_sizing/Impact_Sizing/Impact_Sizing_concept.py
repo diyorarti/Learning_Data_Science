@@ -278,7 +278,7 @@ to evaluate business opportunities, prioritize projects, and allocate limited re
 # IMPACT SIZING FRAMEWORK
 # Define the Problem and Business Objectives
 """
-Defining the Problem and business objectives is the process of clearly understanding 
+Defining the Problem and business objectives is the process of clearly understanding:
     business problem
     the proposed change
     the desired business outcome
@@ -299,10 +299,9 @@ Defining the Problem and business objectives is the process of clearly understan
             Abondan checkout    15,000  
 
         Understading the business Problem:
-            1.Business Problem  | Proposed solution | Business Objective
-                Business problem    what is currently going wrong ?         60% of customers who start checkout abandon it 
-                Proposed solution   What change could solve the pronlem?    Introduce a simple checkout system
-                Business objective  What does the company want to achieve?  Increase revenue and profitablity
+                1.Business problem    what is currently going wrong ?         60% of customers who start checkout abandon it 
+                2.Proposed solution   What change could solve the pronlem?    Introduce a simple checkout system
+                3.Business objective  What does the company want to achieve?  Increase revenue and profitablity
 
             2.Clarifiying questions:
                 Business Probelem: 
@@ -391,7 +390,7 @@ department, project, or business initiative is achieving a specific business obj
                 
         Secondary Metrics: measures additional benefits and help explain the primary results
             it is additional metric to evaluate other effects of the proposed change and understand why the primary metric 
-            improved   or deteriored
+            improved or deteriored
             example: e-commerce checkout system
                 Secondary Metric                    Purpose
                 Checkout completion rate            Measure checkout effectiveness
@@ -415,4 +414,66 @@ department, project, or business initiative is achieving a specific business obj
                 application latency, 
                 fraud rate,
                 customer churn rate
+"""
+
+# Establish Baselines
+"""
+A baseline is a reference value representing existing or expected business performance without implementing a proposed change.
+Establishing baselines is the process of identifying and measuring these reference values so that we can estimate the incremental
+impact of a business initiative.
+
+    Types of baselines:
+    1.Historical baseline   based on previous business performance                      average converstion rate over the last six months
+    2.Current baseline      based on current business performance                       current monthly conversion rate
+    3.Forecasted baseline   expected future performance with the proposed change        Group A in an A/B test 
+    4.Benchmark baseline    performance of a comparable market, product, competitor     conversion rate of a similar checkout system
+
+    Example:
+        an e-commerce company wants to introduce a simplified checkout system to increase conversion rate and operating profit.
+        Previous six month data:
+            Month	    Visitors	    Completed orders	    Revenue	        Conversion rate
+            January	    180,000	        8,640	                $691,200	    4.8%
+            February	190,000	        9,500	                $760,000	    5.0%
+            March	    200,000	        10,200	                $816,000	    5.1%
+            April	    210,000	        10,290	                $823,200	    4.9%
+            May	        220,000	        11,440	                $915,200	    5.2%
+            June	    200,000	        9,930	                $794,400	    4.97%
+            Total	    1,200,000	    60,000	                $4,800,000	    5.0%
+
+        Baseline monthly visitors:      N_o = 1,200,000 / 6 = 200,000
+        Baseline conversion rate:       CR_o = 60,000 / 1,200,000 = 5%
+        Baseline average order value:   AOV_o = 4,800,000 / 60,000 = $80
+        Baseline monthly revenue:       R_o = 200,000 * 0.05 * 80 = $800,000
+        Baseline operating profit:
+            Contribution margin rato        40%
+            Existing monthly fixed costs    $200,000
+            P_o = 800,000 * 0,40 = $120,000
+        Final baseline metrics: 
+            Baseline business performance
+                MonthlyWebsite visitors             200,000
+                Conversion rate                     5.00%
+                Completed orders                    10,000
+                Average order value                 $80
+                Revenue                             $800,000
+                Variable costs                      $480,000
+                Contribution margin                 $320,000
+                Fixed costs                         $200,000
+                Baseline monthly operating profit   $120,000
+
+    How to select a reliable baseline:
+        Historical performance does not always represent what would happen in the future. 
+        Before selecting a baseline, consider the following factors.
+            Factor	                Explanation
+            Seasonality	            Sales may naturally increase during Christmas or Black Friday.
+            Trends	                Conversion rates may already be increasing or decreasing over time.
+            Outliers	            Unusual events may distort historical averages.
+            Target population	    The baseline should represent customers affected by the proposed change.
+            Data quality	        Missing values, duplicates, and tracking errors can distort metrics.
+            External factors	    Economic conditions, competitors, or pricing changes may affect performance.
+            Time period	            The historical period should be relevant to the future estimation period.
+"""
+
+# Build the Impact Equation
+"""
+
 """
