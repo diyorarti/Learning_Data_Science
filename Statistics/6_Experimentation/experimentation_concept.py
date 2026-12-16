@@ -1,15 +1,13 @@
 # Experimentation
 """
-A. Experimentation Fundamentals
+Experimentation Fundamentals
     1. What is Experimentation?
     2. Correlation vs Causation
     3. Randomized Controlled Experiments
     4. A/B Testing
     5. Experimental vs Observational Studies
-"""
-# B
-"""
-B. Define Business Problems and Metrics
+
+Define Business Problems and Metrics
     1. Define the Problem and Business Objectives
     2. Understand the User Journey
     3. Identify the Target Population and User Segments
@@ -21,6 +19,10 @@ B. Define Business Problems and Metrics
         - Secondary Metrics
     6. Establish Baseline Metrics
 
+"""
+
+# 
+"""
 C. Experimental Design and Randomization
     1. Define Control and Treatment Variations
     2. Select the Unit of Randomization
@@ -298,6 +300,50 @@ Participants are randomly assigned to two groups:
 """
 
 # Experimental vs Observational Studies
+"""
+In Data Science, there are two fundamental approaches to studying relationships between variables:
+    Experimental Studies
+    Observational Studies
+
+    Experimental Studies
+        An Experimental study is a research method in which the researcher deliberately manipulates one or more 
+        independent variables and measures their effects on a dependent variable
+        Example:
+            An E-commerce company wants to determine whether offersing discount coupons increase the purchase 
+            conversion rate
+            Data scientists randomly assign N(example 20,000) customers to two groups
+                Control Group A:   10,000    No discount coupon     Conversion rate 10%
+                Treatment Group B: 10,000    Yes discount coupon    Conversion rate 12%
+        
+        Types of Experimental Studies:
+            Randomized Controlled Experiments (RCTs)
+            Non-Randomized Controlled Experiments 
+
+    Observational Studies
+        An Observational study is a research method in which the resesearcher observes and analyzes the existing data
+        behaviors, and outcomes without deliberately manipulating variables or assigning treatments.
+        Example:
+            An e-commerce company has collected historical customer data over the previous six months.
+            Some customers received coupons, while others didn't
+            Data scientists analyze the historical data
+                Group A:   10,000    No discount coupon     Conversion rate 10%
+                Group B:   10,000    Yes discount coupon    Conversion rate 15%
+
+        Types of Observational Studies:
+            1.Cross-sectional Study
+                Cross-Sectional Study observes and analyzes data from a population at a particular point in time 
+                or over a short defined period
+            2.Cohort Study 
+                Cohort Study observes a group of individuals over time to investigate the relationship between
+                an exposure and on outcome
+            3.Case Control Study
+                Case Control Study starts by identifying individuals with and without a particular outcome and then 
+                examines their previous exposures or characteristics
+"""
+
+
+
+# Define Business Problems and Metrics
 """
 
 """
