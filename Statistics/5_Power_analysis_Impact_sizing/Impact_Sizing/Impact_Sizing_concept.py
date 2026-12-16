@@ -475,5 +475,113 @@ impact of a business initiative.
 
 # Build the Impact Equation
 """
+Building the Impact Equation is the process of translating a business problem into a methematical equation that estimates
+the incremental business value of a proposed change. The general formula: ΔImpact = Outcome1 - Outcome0
+    Outcome_0 = Expected outcome without the proposed change (baseline)
+    Outcome_1 = Expected outcome with the proposed change
+    ΔImpact = Estimated incremental business impact
 
+    THe general Impact Equation: ΔP = N * (CR1 - CR0) * AOV * CMR - ΔC
+
+    How to build an Impact Equation:
+        1. Identify the business outcome:                   Revenue, profit, cost savings, customer retention
+        2. Identify the variables:                          Determine which KPI contribute to the business outcome
+        3. Define mathematical relationships:               Undersyand how the variables influence the outcome
+        4. Contruct the baseline and expected equations:    Represent business performance with and without the change
+        5. Calculate the incremental difference:            Subtract the baseline outcome from the expected outcome
+    
+    Example:
+        an e-commerce company wants to introduce a simplified checkout system to increase its conversion rate and operating profit.
+        Step-1:
+            Identify the business outcome 
+            The primary business objective is to increase operating profit:
+                Y = Operating profit
+        Step-2:
+            Identify the relevant variables:
+            Monthly visitors	                N	= 200,000
+            Conversion rate	                    CR	= 5%
+            Average order value	                AOV	= $80
+            Contribution margin ratio	        CMR	= 40%
+            Existing monthly fixed costs	    C_0	= $200,000
+            Additional monthly system cost	    ΔC	= $10,000
+        Step-3:
+            Define the mathematical relationships:
+                Completed orders: Monthly visitors * Converstion rate = 200,000 * 0.05 = 10,000
+                Revenue: Completed orders * Average order of value = 10,000 * $80 = $800,000
+                Contribution margin = Revenue * 40% = $800,000 * 0.40 = $320,000
+                Fixed costs = $200,000
+                Operating Profit = $320,000 - $200,000 = $120,000
+            Formulas:
+                Orders = N * CR
+                Revenue = N * CR * AOV
+                Contribution Margin = N * CR * AOV * CMR
+                Operating Profit = N * CR * AOV * CMR - C
+        Step-4:
+            Contruct the Impact Equation:
+            Step-1: Baseline Operating Profit: P0 = N0 * CR0 * AOV0 * CMR0 - C0
+            Step-2: Expected Operating Profit: P1 = N1 * CR1 * AOV1 * CMR1 - C1 
+            Step-3: Incremental Operating Profit: ΔP = P1 - P0
+        Step-5:
+            Calculate the incremental difference
+            Business metric	            Baseline	    Expected	    Incremental impact
+            Monthly visitors	        200,000	        200,000	        0
+            Conversion rate	            5%	            6%	            +1 pp
+            Completed orders	        10,000	        12,000	        +2,000
+            Revenue	                    $800,000	    $960,000	    +$160,000
+            Variable costs	            $480,000	    $576,000	    +$96,000
+            Contribution margin	        $320,000	    $384,000	    +$64,000
+            Fixed costs	                $200,000	    $210,000	    +$10,000
+            Operating profit	        $120,000	    $174,000	    +$54,000
+
+        Absolute and Relative Lift
+            Absolute lift = CR1 - CR0 = 0.001 = 1 percentage point
+            Relative lift = (CR1 - CR0) / CR0 = 0.20 = 20%
+
+    
+"""
+
+# Estimate Equation Inputs
+"""
+Estimating equation inputs is the process of determining reliable and realistic values for the variables in an impact 
+equation using historical data, statistical models, experimental results and business assumptions.
+
+    Four main approaches of Building the Impact equations
+
+    1.Historical Data 
+        Historical data refers to previously collected business data used to estimaate current performance, identify
+        pattenrs, and establish realistic input values for an impact equation
+        Suppose we have this data:
+        Month	    Visitors	Orders	    Revenue
+        January	    180,000	    8,640	    $691,200
+        February	190,000	    9,500	    $760,000
+        March	    200,000	    10,200	    $816,000
+        April	    210,000	    10,290	    $823,200
+        May	        220,000	    11,440	    $915,200
+        June	    200,000	    9,930	    $794,400
+        Total	    1,200,000	60,000	    $4,800,000
+        Monthly visitors:           N = 1,200,000 / 6 = 200,000
+        Baseline conversion rate:   CR0 = 60,000 / 1,200,000 = 0.05 = 5%
+        Average order value:        AOV = 4,800,000 / 60,000 = $80
+        Monthly revenue:            ΔP = 200,000 * 0.05 * $80 = $800,000
+
+        Limitions of historical data
+            1.seasonality
+            2.change customer behavior
+            3.market conditions
+            4.business growth or decline
+            5.outliers and data quality issues
+        
+    2.Regression Analysis
+        Regression analysis can be used to estimate equation inputs by modelling relationships between variables or predicting 
+        future business performance
+        In impact sizing, regression has two particularly useful applications:
+            1.Forecasting future business metrics
+                Example:
+                    Predicting future website traffic
+            2.Estimating relationships between variables
+                example:
+                    Estimating the probability of conversion
+
+    3.A/B Testing
+        
 """
