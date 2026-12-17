@@ -12,10 +12,6 @@ B. Impact Sizing Framework
     3. Establish Baselines
     4. Build the Impact Equation
     5. Estimate Equation Inputs
-        - Historical Data
-        - Regression Analysis
-        - A/B Testing
-        - Assumptions and Benchmarks
     6. Calculate Estimated Impact
     7. Produce Impact Ranges 
         - Conservative Scenario
@@ -583,5 +579,89 @@ equation using historical data, statistical models, experimental results and bus
                     Estimating the probability of conversion
 
     3.A/B Testing
-        
+        A/B Testing is used to estimate the causal effect of a proposed change on a business metric 
+        through randomized controlled experimentation. 
+
+    4.Assumptions and Benchmarks:
+        Sometimes the required data doesn't exist, especially when the company is considering an entirely new feature.
+        In this situations, we use assumptions and benchmarks:
+            Assumptions:
+                An assumption is a reasonable working estimate for an unknown variable, based on available information
+                business knowledge or expert judgement 
+                for example we have not yet conducted an A/B test
+                we might assume the new checkout could increase conversion by 0.5 to 1.5 percentage pointss
+                Scenario	        Expected conversion rate	Absolute lift
+                Conservative	    5.5%	                    0.5 pp
+                Expected	        6.0%	                    1.0 pp
+                Optimistic	        6.5%	                    1.5 pp
+
+            Benchmarks:
+                A benchmark is a reference value obtained from comparable businesses, products, markets, previoud project 
+                or experiments
+                Possible sources include:
+                    - Previous company experiments
+                    - Similar product features
+                    - Internal performance across different markets
+                    - Industry reports
+                    - Competitor performance
+                    - Published research
+"""
+
+# Calculate Estimated Impact
+"""
+Calculating Estimated Impact is the process of applying estimated input values to the impact equation to quantify
+the potential incremental business value of proposed change.
+Depending on the business objective, the estimated impact can be expressed in terms of:
+    - Incremental revenue 
+    - Incremental profit
+    - Cost savings
+    - Additional conversions
+    - Retained conversions
+    - Retained customers
+    - Return on Inverstment(ROI)
+
+    General Formula:
+        ΔImpact = Outcome_1 - Outcome_0 
+        We can express the estimated impact in two ways:
+            1.Absolute Impact: ΔY = Y1 - Y0
+            2.Relative Impact: ΔY = (Y1 - Y0) / Y0 * 100
+
+    Example: E-commerce checkout system:
+        Equation input	                            Estimated value	        Source
+        Monthly visitors N	                        220,000	                Regression forecasting
+        Baseline conversion rate CR_0	            5%	                    Historical data
+        Expected conversion rate CR_1	            6%	                    A/B testing
+        Average order value AOV	                    $80	                    Historical data
+        Contribution margin ratio CMR	            40%	                    Financial data
+        Existing monthly fixed costs	            $200,000	            Financial data
+        Fixed costs after implementing new system   $210,000                A/B testing 
+        Additional monthly system costs ΔC	        $10,000	                Engineering estimate
+
+        Step-1: Calculate Incremental Conversions:
+            ΔOrders = N * (CR1 - CR0) = 220,000 * (0.06 - 0.05) = 2,200
+            the company could generate 2,200 additional orders per month
+        Step-2: Calculate Incremental Revenue:
+            ΔR = ΔOrders * AOV = 2,200 * $80 = $176,000
+        Step-3: Calculate Incremental Contribution Margin 
+            ΔCM = ΔR * CMR = $176,000 * 0.40 = $70,400
+        Step-4: Calculate Inremental Operatoing Profit:
+            ΔP = ΔCM * ΔC = $70,400 - $10,000 = $60,400
+        Step-5: Return On Investment: 
+            ROI = (ΔCM - ΔC) / ΔC * 100 = ($70,400 - $10,000) / $10,000 * 100 = 604%
+            For every $1 spent on the additional monthly system costs, the company could generate $6.04 in incremental operating profit.
+        Compare baseline and expected business performance:
+            Business metric	        Baseline	Expected	    Absolute impact	    Relative impact
+            Monthly visitors	    220,000	    220,000	        0	                0%
+            Conversion rate	        5%	        6%	            +1 pp	            +20%
+            Completed orders	    11,000	    13,200	        +2,200	            +20%
+            Revenue	                $880,000	$1,056,000	    +$176,000	        +20%
+            Variable costs	        $528,000	$633,600	    +$105,600	        +20%
+            Contribution margin	    $352,000	$422,400	    +$70,400	        +20%
+            Fixed costs	            $200,000	$210,000	    +$10,000	        +5%
+            Operating profit	    $152,000	$212,400	    +$60,400	        +39.74%
+"""
+
+# Producing Impact Ranges
+"""
+Pr
 """
