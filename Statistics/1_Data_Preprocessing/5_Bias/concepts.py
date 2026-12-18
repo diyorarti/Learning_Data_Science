@@ -26,7 +26,7 @@
     Multiple Testing and P-Hacking
 
 3. Detecting and Evaluating Bias
-    Sample vs. Population Comparison
+    Sample vs Population Comparison
     Missingness and Nonresponse Analysis
     Descriptive Statistics and Visualization
     Standardized Mean Difference
@@ -112,7 +112,55 @@ which it was selected.
     A common misconception is that increasing sample size automatically makes the sample representative.
 """
 
-#
+# Sources of Bias
+"""
+Source of bias are the stages, processes or decisions in a data science project that can introduce systematic errors, leading to 
+inaccurate or misleading statistical conclusions
+Bias can arise at different stages of a data sicence workflow:
+    1. Data collection 
+    2. Data preprocessing
+    3. Data analysis and modeling
+    4. Interpretation and reporting
+
+    Data Collection Bias
+        Data collection bias occurs when the way observations are selected, measured or recorded systematically distorts the data
+        Common sources:
+            Selection Bias | Sampling Bias | Nonresponse Bias | Measurement Bias | Response Bias
+        
+    Data Preprocessing Bias:
+        Data preprocessing bias occurs when data cleaning, filtering, missing-value handling, or transformation 
+        introduces systematic distortions.
+        Common sources:
+            Removing valid observations as outliers
+            Filtering certain customer groups disproportionately
+            Inappropriate missing-value imputation
+            Using inconsistent preprocessing methods across groups
+
+    Data Analysis and Modeling Bias:
+        Analysis and modeling bias can occur when model assumptions, variable selection or statistical methods systematically 
+        distort estimated relationships
+        Common sources:
+            Omitted Variable Bias
+            Confounding 
+            Incorrect Model Specification
+            Data Leakage
+            Inappropriate Feature Selection
+
+    Interpreation and Reporting Bias
+        Interpreation and reporting bias occurs when results arre selectively interpreted, presented or cummunicated 
+        in ways that favor particular conclusions.
+        Common sources:
+            Confirmation Bias
+            Selective Reporting
+            Pulication Bias
+            P-Hacking 
+            Misleading Data Visualization
+"""
+
+
+
+# TYPES OF BIAS
+# Selection Bias
 """
 
 """
