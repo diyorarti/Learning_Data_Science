@@ -14,31 +14,12 @@ B. Impact Sizing Framework
     5. Estimate Equation Inputs
     6. Calculate Estimated Impact
     7. Produce Impact Ranges 
-        - Conservative Scenario
-        - Expected Scenario
-        - Optimistic Scenario
     8. Validate Assumptions and Results
         - Bias and Confounding
-        - Incremental Impact vs. Correlation
+        - Incremental Impact vs Correlation
         - Cannibalization and Double-counting
     9. Evaluate Second-order Effects
     10. Communicate Findings and Recommendations
-
-C. Practical Impact Sizing in Python
-    1. Estimate Baseline Business Metrics
-    2. Build Impact Equations
-    3. Calculate Incremental Revenue or Conversions
-    4. Perform Scenario Analysis
-    5. Perform Sensitivity Analysis
-    6. Visualize Estimated Business Impact
-    7. Interpret Results and Recommend a Business Decision
-    
-D. Practical Case Studies
-    1. Estimate Revenue Impact from Increasing Conversion Rate
-    2. Estimate Business Impact from Reducing Customer Churn
-    3. Estimate Revenue from Launching a New Product Feature
-    4. Estimate the Impact of a Marketing Campaign
-    5. Evaluate Whether an A/B Experiment Is Worth Running
 """
 
 # FUNDATEMNTALS
@@ -663,5 +644,82 @@ Depending on the business objective, the estimated impact can be expressed in te
 
 # Producing Impact Ranges
 """
-Pr
+Producing Impact Ranges is the process of  estimating potential business impact under different assumptions
+to account for uncertainty in the impact equation inputs. 
+Above we estimated that the new checkout system could generate $60,400 in incremental monthly operating profit. However,
+this is a point estimate, not a guaranteed. Actual business performance may be better, or worse than expected.
+Instead of providing only one estimate, a data scientist typically considers three scenarios:
+    Conservative Scenario: Less favorable, but plausible business conditions                    $25,200
+    Expected Scenario:     The most reasonable central estimate based on available evidence     $60,400
+    Optimistic Scenario:   More favorable, but plausible business conditions                    $95,600
+
+    Why do we need Impact Ranges:
+        The inputs of impact equation frequently contain uncetainty:
+            Equation input	            Source of uncertainty
+            Monthly visitors	        Forecasting error, seasonality
+            Conversion improvement	    Sampling uncertainty, changing customer behavior
+            Average order value	        Changes in purchasing behavior
+            Contribution margin ratio	Changes in variable costs
+            Implementation costs	    Unexpected development and maintenance costs
+            Rollout rate	            Technical or operational constraints
+        Impact Ranges help companies understand potential benefits, financial risks, and the consequences of incorrect assumptions.
+
+    Example: E-commerce new checkout system
+        we are uncertain about how much the new checkout system will increase the conversion rate.
+        We establish three scenrios while keeping other variables constant:
+            Input	                        Conservative	    Expected	    Optimistic
+            Monthly visitors	            220,000	            220,000	        220,000
+            Baseline conversion rate	    5%	                5%	            5%
+            Expected conversion rate	    5.5%	            6%	            6.5%
+            Absolute conversion lift	    0.5 pp	            1 pp	        1.5 pp
+            Average order value	            $80	                $80	            $80
+            Contribution margin ratio	    40%	                40%	            40%
+            Additional fixed costs	        $10,000	            $10,000	        $10,000
+
+        A.Conservative Scenario:
+            suppose the conversion rate increases from 5% to 5.5%
+            Incremental orders:     ΔOrders = 220,000 * 0.005 = 1,100
+            Incremental Revenue:    ΔR = 1,100 * 80 = $88,000
+            Incremental Contribution Margin: ΔCM = 88,000 * 0.40 = $35,200
+            Incremental operating profit:    ΔP = 35,200 - 10,000 = $25,200
+        B.Expected Scenario:
+            suppose the conversion rate increases from 5% to 6%
+            Incremental orders:     ΔOrders = 220,000 * 0.01 = 2,200
+            Incremental Revenue:    ΔR = 2,200 * 80 = $176,000
+            Incremental Contribution Margin: ΔCM = 176,000 * 0.40 = $70,400
+            Incremental operating profit:    ΔP = 70,400 - 10,000 = $60,400
+        C.Optimistic Scenario:
+            suppose the conversion rate increases from 5% to 6.5%
+            Incremental orders:     ΔOrders = 220,000 * 0.01 = 3,300
+            Incremental Revenue:    ΔR = 3,300 * 80 = $264,000
+            Incremental Contribution Margin: ΔCM = 264,000 * 0.40 = $105,600
+            Incremental operating profit:    ΔP = 105,600 - 10,000 = $95,600
+        Estimated Scenario range: $25,200 - $95,600
+    
+    Scenario analysis with multiple variables
+        In the previous example we changed only the conversion rate
+        However in real-world projects, multiple inputs may change simultaneously:
+            Input	                    Conservative	    Expected	        Optimistic
+            Monthly visitors	        200,000	            220,000	            240,000
+            Conversion lift	            0.5 pp	            1 pp	            1.5 pp
+            Average order value	        $75	                $80	                $85
+            Contribution margin ratio	35%	                40%	                45%
+            Additional fixed costs	    $12,000	            $10,000	            $8,000
+
+    Scenario Analysis vs Sensitivity Analysis:
+                        Scenario Analysis	                                Sensitivity Analysis
+        Purpose	        Evaluate different possible business outcomes	    Understand how strongly individual inputs influence the outcome
+        Approach	    Change one or more inputs to represent a scenario	Typically change one input while holding others constant
+        Main question	What could happen under different conditions?	    Which variable has the greatest influence on the result?
+        Output	        Conservative, expected and optimistic estimates	    Changes in impact relative to changes in inputs
+
+    Impact Ranges vs. Confidence Intervals:
+        Scenario Range:         Represents business outcomes under different selected assumptions.
+        Confidence Interval:    Quantifies statistical sampling uncertainty around an estimated 
+                                population parameter using a statistical procedure.
+"""
+
+# Validate Assumptions and Results
+"""
+
 """
