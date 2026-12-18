@@ -119,9 +119,90 @@ _cost function with Regularization (9):
 
 # Exponent 
 """
+A.Logistic Regression Fundamentals
+    Logistic Regression?
+    Linear Regression vs Logistic Regression
+    Sigmoid Function
+    Probability, Odds and Log-Odds
+    Logistic Regression Mathematical Model
+    Decision Boundary
+        - Linear Decision Boundary
+        - Nonlinear Decision Boundary
+    Classification Threshold
 
+B. Loss and Cost Functions
+    1. Why MSE is Not Preferred
+    2. Binary Cross-Entropy (Log Loss)
+    3. Maximum Likelihood Estimation (MLE)
+    4. Convexity of the Cost Function
+
+C. Optimization
+    1. Gradient Descent Derivation
+    2. Batch Gradient Descent
+    3. Stochastic Gradient Descent
+    4. Mini-Batch Gradient Descent
+
+D. Logistic Regression Assumptions
+    1. Appropriate Categorical Target
+    2. Independence of Observations
+    3. Linearity in Log-Odds
+    4. No Severe Multicollinearity
+    5. Sufficient Sample Size
+    6. Absence of Complete Separation
+
+E. Model Interpretation
+    1. Interpreting Coefficients
+    2. Interpreting the Intercept
+    3. Odds Ratio
+    4. Impact of Feature Changes on Probability
+    5. Statistical Significance of Coefficients
+    6. Confidence Intervals for Coefficients
+
+F. Model Complexity and Regularization
+    1. Underfitting and Overfitting
+    2. Polynomial and Interaction Features
+    3. L1 Regularization (Lasso)
+    4. L2 Regularization (Ridge)
+    5. Elastic Net Regularization
+
+G. Model Evaluation
+    1. Confusion Matrix
+    2. Accuracy
+    3. Precision
+    4. Recall (Sensitivity)
+    5. Specificity
+    6. F1-Score
+    7. ROC Curve and ROC-AUC
+    8. Precision-Recall Curve and PR-AUC
+    9. Log Loss
+    10. Decision Threshold Optimization
+
+H. Practical Considerations
+    1. Feature Scaling
+    2. Categorical Feature Encoding
+    3. Handling Imbalanced Data
+    4. Hyperparameter Tuning
+    5. Probability Calibration
+
+I. Multiclass Logistic Regression
+    1. One-vs-Rest (OvR)
+    2. Multinomial Logistic Regression
+    3. Softmax Function
+    4. Categorical Cross-Entropy
+
+J. Logistic Regression Limitations
+
+K. Implementation
+    1. Logistic Regression from Scratch
+    2. Logistic Regression with Scikit-learn
+    3. Real-World Classification Project
 """
 
+# FUNDAMELTALS
+# 
+"""
+
+"""
 
 
 import numpy as np

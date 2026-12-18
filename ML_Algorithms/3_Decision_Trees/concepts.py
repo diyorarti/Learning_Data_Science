@@ -1,3 +1,4 @@
+# Coursera
 """
 Decision Trees(1):
 
@@ -171,6 +172,13 @@ XGBoost (11):
                 make it more likely to pick miscalssified examples from previously trained trees.
             Train a Decision Tree on the new dataset.
 """ 
+
+
+# Exponent
+"""
+
+"""
+
 
 import numpy as np
 from collections import Counter
