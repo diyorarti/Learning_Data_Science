@@ -162,5 +162,13 @@ Bias can arise at different stages of a data sicence workflow:
 # TYPES OF BIAS
 # Selection Bias
 """
+Selection Bias occurs when the process of selecting observations for a study systematically favors certain individuals
+of groups, causing the selected sample to differ from the target population in ways that can distort statical conclusions.
 
+    Key characteristics:
+        It occurs during the selection of observations
+        Certain individuals or groups may be overpresented or underpresented 
+        it can lead to biased statistical estimates and misleading conclusions
+        Increasing the sample size doesn't automatically elimiate selection bias
+    
 """
