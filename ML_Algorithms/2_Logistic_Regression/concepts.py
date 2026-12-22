@@ -119,30 +119,25 @@ _cost function with Regularization (9):
 
 # Exponent 
 """
-A.Logistic Regression Fundamentals
-    Logistic Regression?
-    Linear Regression vs Logistic Regression
-    Sigmoid Function
-    Probability, Odds and Log-Odds
-    Logistic Regression Mathematical Model
-    Decision Boundary
-        - Linear Decision Boundary
-        - Nonlinear Decision Boundary
+Algorithm
+    Sigmoid function
+    Probability | Odds | Log-Odds
+    Decision Boundary 
     Classification Threshold
 
-B. Loss and Cost Functions
-    1. Why MSE is Not Preferred
-    2. Binary Cross-Entropy (Log Loss)
-    3. Maximum Likelihood Estimation (MLE)
-    4. Convexity of the Cost Function
+Cost Function
+    Loss Function (Binrary Cross Entroy)
+    Maximum Likelihood Estimation MLE
+    Convexity of the Cost Function
 
-C. Optimization
-    1. Gradient Descent Derivation
-    2. Batch Gradient Descent
-    3. Stochastic Gradient Descent
-    4. Mini-Batch Gradient Descent
+Oprimization Algorthims
+    Gradient Descent 
+    Batch Graidet descent
+    Mini-batch Gradient Descent
 
-D. Logistic Regression Assumptions
+    
+
+Logistic Regression Assumptions
     1. Appropriate Categorical Target
     2. Independence of Observations
     3. Linearity in Log-Odds
@@ -150,7 +145,7 @@ D. Logistic Regression Assumptions
     5. Sufficient Sample Size
     6. Absence of Complete Separation
 
-E. Model Interpretation
+Model Interpretation
     1. Interpreting Coefficients
     2. Interpreting the Intercept
     3. Odds Ratio
@@ -158,14 +153,20 @@ E. Model Interpretation
     5. Statistical Significance of Coefficients
     6. Confidence Intervals for Coefficients
 
-F. Model Complexity and Regularization
-    1. Underfitting and Overfitting
-    2. Polynomial and Interaction Features
-    3. L1 Regularization (Lasso)
-    4. L2 Regularization (Ridge)
-    5. Elastic Net Regularization
+Model Complexity
+    Underfitting
+    Overfitting
+    Bias Variance 
+    Bias Variance Trade off
 
-G. Model Evaluation
+Regularization
+    L1 Regularization (Lasso)
+    L2 Regularization (Ridge)
+    Elastic Net Regularization
+
+Polynomial and Interaction Features
+
+Model Evaluation
     1. Confusion Matrix
     2. Accuracy
     3. Precision
@@ -177,25 +178,14 @@ G. Model Evaluation
     9. Log Loss
     10. Decision Threshold Optimization
 
-H. Practical Considerations
-    1. Feature Scaling
-    2. Categorical Feature Encoding
-    3. Handling Imbalanced Data
-    4. Hyperparameter Tuning
-    5. Probability Calibration
 
-I. Multiclass Logistic Regression
+Multiclass Logistic Regression
     1. One-vs-Rest (OvR)
     2. Multinomial Logistic Regression
     3. Softmax Function
     4. Categorical Cross-Entropy
 
-J. Logistic Regression Limitations
-
-K. Implementation
-    1. Logistic Regression from Scratch
-    2. Logistic Regression with Scikit-learn
-    3. Real-World Classification Project
+Logistic Regression Limitations
 """
 
 # FUNDAMELTALS

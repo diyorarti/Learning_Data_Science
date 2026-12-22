@@ -220,6 +220,13 @@ Requirements
     5. Similar scales
     6. Independence
 
+Model Interpretation
+    Interpreting Coefficients
+    Interpreting the Intercept
+    Impact of Feature Changes 
+    Statistical Significance of Coefficients
+    Confidence Intervals for Coefficients
+    
 Limitions
 """
 
