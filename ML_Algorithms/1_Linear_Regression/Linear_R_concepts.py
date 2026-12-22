@@ -23,7 +23,7 @@ Cost Function Formula (3)
 Cost Function Intuition (4)
 Visualizing Cost Function (5)
 Visualization examples of Cost Function (6)
-    THe model makes predictions, but thoses predictions are not always correct. So we need a way to measure: How wrong is the model ?
+    THe model makes predictions, but those predictions are not always correct. So we need a way to measure: How wrong is the model ?
         This is called the "Cost Function " 
         For Linear Regression the most common used cost function is Mean Sqaured Error:
             J(w, b) = 1/(2m) * Σᵢ₌₁ᵐ (ŷ⁽ⁱ⁾ - y⁽ⁱ⁾)²
