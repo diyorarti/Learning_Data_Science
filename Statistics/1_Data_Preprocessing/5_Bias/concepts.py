@@ -170,5 +170,72 @@ of groups, causing the selected sample to differ from the target population in w
         Certain individuals or groups may be overpresented or underpresented 
         it can lead to biased statistical estimates and misleading conclusions
         Increasing the sample size doesn't automatically elimiate selection bias
-    
+
+    example: E-commerce company wants to estimate customer satisfaction rate
+        Compnay has total 10,000 customers 
+        the population contains two groups:
+            Customer group	            Customers	    Satisfied	        Satisfaction rate
+            Successful deliveries	    8,000	        7,200	            90%
+            Delayed deliveries	        2,000	        400	                20%
+            Total population	        10,000	        7,600	            76%
+        True P_Satisfied = 7600 / 10,000 = 0.76 = 76%   here successful and delayed delivery customers are choosen 
+        Biased P_Satisfied = 7,200 / 8000 = 0.9 = 90%   here only successful delivery customers are chosen
+
+    Selection Bias Detection
+        Examine the selection process       Understanf how observations entered the dataset
+        Compare sample and population       Compare distributions of relevant characteristics
+        Check inclusion probailities        Identify groups with different chances of selection 
+        Analyze missing groups              Determine whether inportant subpopulations were excluded 
+        Statistical comparisons             Use standardized differences, chi-square tests, or other appropriate methods
+"""
+
+# Sampling Bias
+"""
+Sampling Bias occurs the method used to select observations systematically favors certain individuals or groups, resulting in 
+a sample that does not adequately represent the target population
+
+    Key characteristics:
+        It occurs during the sampling process.
+        Some population groups may have a higer or lower chance of being selected.
+        It can lead to inaccurate estimates of population characteristics.
+        Increasing the sample size doesn't automatically eliminate sampling bias.
+        It is generally considered a type of selection bias.
+
+    The population contains two customers groups:
+        Customer group              Population              Average spending
+        Regular                     8,000 (80%)             $100
+        Premium                     2,000 (20%)             $300
+        Total                       10,000 (100%)           $140
+
+        The True population mean μ = 0.80 * 100 + 0.20 * 300 = $140
+
+        Sample-1:
+            1,000 customers          40% regular customers and 60% premium customers
+            μ = 0.40 * $100 + 0.60 * $300 = $220
+        Sample-2:
+            1,000 customers         50% regular customers and 50% premium customers
+            μ = 0.50 * $100 + 0.50 * $300 = $200
+        Sample-3:
+            1,000 customer          80% regular customers and 20% premium customers
+            μ = 0.80 * $100 + 0.20 * $300 = $140
+
+    Sapling Bias Detection
+        Step-1: Define the target population
+                Example: all customers who purchased at least once in the last 12 months
+        Step-2: Examine the sampling method
+                Ask how customers were selected and whether any groups were excluded or favored
+        Step-3: Compare sample and population characteristics
+                example:
+                    Variable	        Population	    Sample-1        Sample-2
+                    Premium customers	20%     	    60%             50%
+                    Regular customers	80%	            40%             50%
+        Step-4:Apply statistical methods and appropriate
+            - Compare proportions and distributions.
+            - Use standardized differences.
+            - Consider a chi-square goodness-of-fit test.
+            - Examine whether important outcomes differ between groups.
+"""
+
+# Undercoverage Bias
+"""
 """
