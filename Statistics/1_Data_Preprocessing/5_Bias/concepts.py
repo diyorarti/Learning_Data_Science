@@ -238,4 +238,48 @@ a sample that does not adequately represent the target population
 
 # Undercoverage Bias
 """
+Underconverage Bias occurs when certain indivduals or groups in the target population are exluded or insufficiently represented 
+because the sampling frame does not adequately cover the entire population.
+
+    Key characteristics:
+        It occurs when the sampling frame does not adequately covers the target population
+        Certain groups may be systematically excluded or underrepresented
+        It can lead to biased population estimates if exluded groups differ in the characteristics being studied
+        Increasing the sample size within an incomplete sampling frame doesn't automatically solve the problem
+        It is a specific source of sampling bias
+
+    example: e-commerce company wants to estimate customer satisfaction:
+        Company has 10,000 customers
+        THe population contains two groups:
+                Customer group	        Population	        Satisfaction rate
+                Mobile app users	    7,000 (70%)	        90%
+                   Website-only users	    3,000 (30%)	        50%
+                Total	                10,000	            78%
+            True population satisfaction rate P_satisfied = 0.70 * 0.90 + 0.30 * 0.50 = 0.78 = 78%
+        Sample-1: 
+            1000 customsr       only Mobile app users
+            P_satisfied = 90%
+        Sample-2: 
+            1000 cusotmers      50% Mobile app users        50% Website users
+            P_satisfied = 0.50 * 0.90 + 0.50 * 0.50 = 0.70 = 70%
+
+    Detecting undercoverage bias:
+        Step-1 Define the target population 
+            Example: all customers who purchased at least once during the past year
+        Step-2 Examine the sampling frame
+            Determine which customers are included in the sampling list and which may be missing
+        Step-3: Compare coverage across population groups
+            example:
+            Customer group	    Population	    Sampling frame	    Coverage rate
+            App users	        7,000	        7,000	            100%
+            Website-only users	3,000	        0	                0%
+        Step-4: Calculate the coverage rate:
+            Coverage Rate = Eligible population members in frame / Total target population * 100%
+            in our example: Coverage rate = 7000 / 10000 * 100% = 70%
+
+"""
+
+# Self-Selection Bias
+"""
+
 """
