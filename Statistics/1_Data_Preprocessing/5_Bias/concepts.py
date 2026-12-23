@@ -1,31 +1,19 @@
 # Bias
 """
-1. Fundamentals
+Fundamentals
     Bias Definition
     Sample Representativeness
     Sources of Bias
 
-2. Types of Bias
+Exponent Bias section given bias types:
     Selection Bias
     Sampling Bias
-    Undercoverage Bias
-    Self-Selection Bias
-    Nonresponse Bias
-    Attrition Bias
-    Survivorship Bias
-    Measurement Bias
     Response Bias
-    Social Desirability Bias
-    Recall Bias
-    Interviewer Bias
     Confirmation Bias
-    Omitted Variable Bias
-    Confounding
-    Data Leakage
-    Publication and Reporting Bias
-    Multiple Testing and P-Hacking
+    Survivorship Bias
+    Omitted variable Bias
 
-3. Detecting and Evaluating Bias
+Detecting and Evaluating Bias
     Sample vs Population Comparison
     Missingness and Nonresponse Analysis
     Descriptive Statistics and Visualization
@@ -280,6 +268,75 @@ because the sampling frame does not adequately cover the entire population.
 """
 
 # Self-Selection Bias
+"""
+Sel-Selection occurs when individuals voluntarily decide whether to participate in a study, survey or experiment 
+and their decision to participate is related to the characteristics or outcomes being studied.
+    Key characteristics:
+        Individuals decide whether to participate
+        Participation is not determined solely by random selection 
+        People with certain characteristics, experiences or opinions may be more likely to volunteer
+        The resulting sample may not represent the target population
+        It is a specific mechanism of selection
+
+    Example: E-commerce company wants to estimate customer satisfaction
+        The company has 10,000 customers 
+        The company sends an optional survey invintation to all customers
+        However, customers who are dissatisfied are more motivated to express their opinions
+        Here Hypothetical data:
+            Customer group	    Population	    Survey participants	    Participation rate
+            Satisfied	        8,000	        800	                    10%
+            Dissatisfied	    2,000	        1,000	                50%
+            Total	            10,000	        1,800	                18%
+        the actual satisfaction rate: P_satisfied = 8000 / 10000 = 80%
+        survey participants result:   P_satisfied = 800 / 1800 = 44.4%
+"""
+
+
+
+# DETECTING AND EVALUATING BIAS
+# Sample vs Population Comparision
+"""
+Sample vs Population Comparision is a statistical approach used to evaluate how well a sample repsents its target population 
+by comparing their relevant characteristics, distributions, and summary statistcs.
+In simple terms, we compare the sample with the population to identify whether certain groups are overrepresented, underrepresented
+or systematically different.
+
+    Example:
+        E-commerce compansy wants to estimate customer average spending
+        The company has 10,000 customers 
+        Selected 2,000 custmers for experiment
+            Customer characteristic	            Population	    Sample
+            Regular customers	                70%	            40%
+            Premium customers	                30%	            60%
+            Average age	                        35 years	    42 years
+            Average spending	                $150	        $210
+        Two immediate potential problems:
+            Premium customers are overrepresented by 30 percentage points
+            Sampled customers are older on averahe than the population
+    
+    How to compare a sample with its population
+        Define the Target population
+        Identify Relevant Variables
+        Compare Distributions
+        Quantify Differences
+        Investigate and Address differences
+
+    If Population data is Unavailable
+        Instead data scientists map compare the sample with:
+            - Known population totals or proportions
+            - Census or adminstrative data
+            - Reliable historical data
+            - External bechmarks
+            - A probability-based reference sample
+
+    Limitions:
+        - Matching the population on observed variables does not guarantee representativeness on unobserved variables
+        - Differences may arise from random sampling variability rather than systematic bias
+        - Some differences may be intential such as disproportionate stratified sampling 
+        - Statistical adjustments may reduce known imbalances but can not automatically elimate all sources of bias
+"""
+
+# Missingness and Nonresponse Analysis
 """
 
 """
