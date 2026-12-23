@@ -59,7 +59,7 @@ Descriptive Statistics
                            /  \
                           /    \
                          /      \
-        3. Mean vs Median comparisation
+        3. Mean, Median, Mode comparisation
             mean ≈ median ≈ mode
 
         4. Skewness tell whether the data is symmetric or not
@@ -122,11 +122,10 @@ Descriptive Statistics
     1. Positive (right) skewed --> when the tail on the right of the distribution is longer or flatter than the tail on left
                                    Simple: most values are small, a few values are very large
                                    Example: Household income, Customer spending, house price
-                                   Frequency| ███████████
-                                            | ████████
-                                            | ████
-                                            | ██
-                                            |________________________________Values
+                                  Frequency |           ███
+                                            |          ███████
+                                            |         ███████████
+                                            |________███████████████______Values
 
 
     2. Negative (left) skewed --> When the tail on the left of the distribution is longer and flatter than the tail on right

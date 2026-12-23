@@ -35,7 +35,7 @@ The types of missing Data:
                 3. File Corruption: some cells may disappear because of a Software problem
         MCAR --> these values can be dropped if small amount, because it will not effect , analysis is unually not strong biased
         Detection methods:
-            1. Creating a new column(missing indicator) with missing values and Comparing the columns with other columns
+            1. Creating a new column(missing indicator) with missing values and Comparing the column with other columns
                 Question : are the missing values mostly from one group ? if No it is likely MCAR, if Yes it is likely MAR
         Treatement methods:
             1. Dropping when missing percentage is small
