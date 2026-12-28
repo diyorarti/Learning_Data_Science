@@ -1,4 +1,4 @@
-# Content table
+# RANDOM VARIABLES AND PROBABILITY FUNCTIONS
 """
 Random Variables and Probability Functions
 │
@@ -23,8 +23,8 @@ Random Variables and Probability Functions
  
 # Random Variable
 """
-A Variable is something that can take different values.Example: Age column with values [30, 21, 33, 23, 24]
-                                                                Here Age is a variale. [30, 21, 33, 23, 24] - values
+A Variable is something that can take different values. Example: Age column with values [30, 21, 33, 23, 24]
+                                                                 Here Age is a variale. [30, 21, 33, 23, 24] - values
     Random variable is a variable whose value is determined by the outcome of a random experiment.
     Example: Rolling a six sided die.
             Possible outcomes: {1, 2, 3, 4, 5, 6}
@@ -45,15 +45,15 @@ How is probability distributed accross those possible values ?
     A Probability function is a mathematical rule that describes how probabolities are associated with the possible values of a random variable.
         example: X = numbers of heads when tossing a coin twice.
                 Possible values: {0, 1, 2}
-            here we also want to know:
-                How liekly is X = 0
-                How likely is X = 1
-                How likely is X = 2
-                | X = number of heads | Probability |
-                | ------------------: | ----------: |
-                |                   0 |        0.25 | 
-                |                   1 |        0.50 |
-                |                   2 |        0.25 |
+                here we also want to know:
+                    How liekly is X = 0
+                    How likely is X = 1
+                    How likely is X = 2
+                    | X = number of heads | Probability |
+                    | ------------------: | ----------: |
+                    |                   0 |        0.25 | 
+                    |                   1 |        0.50 |
+                    |                   2 |        0.25 |
         So: 
             Random vaiable tells us: What values can occur ?
             Probability functoion tells us: How likely are those values ?
@@ -87,9 +87,9 @@ PMF(Probability Mass Function) → discrete
         HT      - 1
         TT      - 0
         X ∈ {0, 1, 2}
-        X = 0 -> Only TT gives, 1 TT in 4 possible outcomes  P(X = 0) = 1 / 4 = 0.25
-        X = 1 -> TH, HT gives, 2 HT, HT in 4 possible outcomes P(X = 1) = 2 / 4 = 0.50
-        X = 2 -> Only HH gives, 1 HH in 4 possible outcomes P(X = 2) = 1 / 4 = 0.25
+        X = 0 -> Only TT gives, 1 TT in 4 possible outcomes        P(X = 0) = 1 / 4 = 0.25
+        X = 1 -> TH,  HT gives, 2 HT and HT in 4 possible outcomes P(X = 1) = 2 / 4 = 0.50
+        X = 2 -> Only HH gives, 1 HH in 4 possible outcomes        P(X = 2) = 1 / 4 = 0.25
     Two important properties of PMF 
         1. every probability must be between 0 and 1
         2. all probabilities must sum to 1 
@@ -113,7 +113,7 @@ Uniform Distribution PDF
         Suppose: f_X(x) = 0.1
         We want: P(3 ≤ X ≤ 5) = ?
         P(a ≤ X ≤ b) = ∫ₐᵇ f_X(x) dx = ∫₃⁵ * 0.1 = (5-3) * 0.1 = 0.2 
-        Converting to % 0.2 * 100 = 20
+        Converting to percentage: 0.2 * 100 = 20%
         there is 20% proability x can be a value between 3 and 5
 
     What about One exact value:
