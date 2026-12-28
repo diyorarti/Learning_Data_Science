@@ -9,6 +9,7 @@ Expected Value
     Standard Deviation
     Covariance
 """  
+
 # Expected value of a Random Variable 
 """
 Expected value
@@ -42,7 +43,7 @@ Expected value
             0(0.1)+1(0.2)+2(0.6)+3(0.1)=0+0.2+1.2+0.3=1.7
         
     Expected value of a discrete random variable
-        E[X] = Σₓ xP(X = x) means for each possible value x, calculate value*porb, then add everythin together.
+        E[X] = Σₓ xP(X = x) means for each possible value x, calculate value * porb, then add everythin together.
         Example:
             X = {0,1,2,3}
             P(X) = {0.1,0.2,0.6,0.1}
@@ -189,7 +190,7 @@ Variance tells us:
             E[X] = 5, values are very close to 5
             E[Y] = 5, values are very far from 5
         So: Var(Y) > Var(X)
-    Formual:
+    Formula:
         Var(X) = E[(X - E[X])²]
         1-step: E[X] = 5. this is the expected value or mean
         2-step: X - E[X]. this tells, how far each possible value is from the mean
