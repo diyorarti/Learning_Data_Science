@@ -1,6 +1,6 @@
+# LAWS OF PROBABILITY
 """
 The Laws of probability are fundamental principles that govern the behavior and relationships between events in probability theory.
-Hierarchical structure:
 ├── 1. Event operations
 │   ├── Intersection: A ∩ B
 │   ├── Union: A U B
@@ -25,7 +25,7 @@ Hierarchical structure:
   
 # Event Operations
 """
-Event Operations are ways of combining or midifying events to create a new event
+Event Operations are ways of combining or modifying events to create a new event
 In probability, an event is a set of outcomes from the sample space. 
         For example:
             Rolling one fair six-sided die.
@@ -149,7 +149,7 @@ Addition rule:
     Addition rule calculates the probability that Event A or B happens
 
     General Addition rule:
-        General Addition rule is used whens event may overlap, meaning they may happen together: 
+        General Addition rule is used when event may overlap, meaning they may happen together: 
         Formula: P(A U B)= P(A) + P(B) - P(A ∩ B)
         Example: Rolling a die
             Sample space S = {1, 2, 3, 4, 5, 6}
@@ -183,13 +183,13 @@ Multiplication Rule
         It can also be written in the reverse order: P(A ∩ B) = P(B) * P(A | B)
         Here:
             P(A) -> probability that A happens
-            P(B | A) -> probability that B happens after we know A happened
+            P(B | A) -> probability of B happens after we know A happened
             P(A ∩ B) -> probability that both happen
             Probability of the first event * probability of the second event after the first
         Example:
             Rolling a six sided fair die:
                 A event -> Even number -> S={2, 4, 6}
-                B event -> a numb > 3  -> S={4, 5, 6}
+                B event -> a num > 3   -> S={4, 5, 6}
                 these events are dependet
                 A ∩ B -> S={4, 6}
             P(A ∩ B) = ?
@@ -213,7 +213,7 @@ Multiplication Rule
             P(HH) = 25%
 
 Conditional Probability
-    Conditional Probability is the probability of an event after we receive additional information that another event has already happened.
+    Conditional Probability is the probability of an event happens after we receive additional information that another event has already happened.
     It answers: What is the probability of event A, given that event B has happened.
     The notation is P(A | B) , read it as "THe probability of A, given B" 
     THe main idea: the sample space becomes smaller. 
@@ -223,8 +223,8 @@ Conditional Probability
     Example:
         Rolling a fair six-sided die.
         THe complete sample sapce: S = {1, 2, 3, 4, 5, 6}
-        Event A: rolling an even number A={2, 4, 6}
-        EVent B: rolling a num greater than 3 B={4, 5, 6}
+        Event A: rolling an even number         A={2, 4, 6}
+        Event B: rolling a num greater than 3   B={4, 5, 6}
         Now Calculate: P(A | B)
         What is the probability of en even number(A event), given that we already know the result is greater than 3. 
         Calculation:

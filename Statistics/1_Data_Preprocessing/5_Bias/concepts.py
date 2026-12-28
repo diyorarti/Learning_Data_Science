@@ -79,7 +79,7 @@ which it was selected.
     Non-Representative Sample:  A sample that differs systematically from the target population in ways that may discort statistical estimates
 
     Pratical Example:
-        The true populatiin contains: Population size 10,000,  60% regular customers and 40% premium customers
+        The true population contains: Population size 10,000,  60% regular customers and 40% premium customers
         Sample-1: Representative Sample:
             sample size = 1000      60% regular customers      40% premium customers
         Sample-2: Non-Representative Sample:

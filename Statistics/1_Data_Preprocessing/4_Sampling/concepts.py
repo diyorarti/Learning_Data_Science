@@ -35,7 +35,7 @@ Simple Random Sampling
         3. Sampling without Replacement: after a member is selected, the same member cannot be selected again.
             sample_df = df.sample(n=500, replace=False, random_state=42)
         4. Sampling with Replacement: after an observation is selected, it is returned to the population and may be selected again.
-            sample_df = df.sample(n=500, replace=Truem random_state=42)
+            sample_df = df.sample(n=500, replace=True, random_state=42)
     
     Advantages:
         1. No conscious selection bias
@@ -45,7 +45,7 @@ Simple Random Sampling
     
     Disadvantages:
         1. requires complete population list
-        2. small groupds may be underrepresented
+        2. small groups may be underrepresented
 
     
 Systematic Sampling  
