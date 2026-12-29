@@ -338,5 +338,7 @@ or systematically different.
 
 # Missingness and Nonresponse Analysis
 """
-
+Missingness and Nonresponse Analysis is the process of investigating why observations or values are missing from a dataset,
+determining whether the missing information is systematicallt related to certain characteristics or outcomes,
+and evaluating how it may affect statistical conclusions.
 """

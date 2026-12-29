@@ -26,7 +26,7 @@ A probability distribution is the pattern that describes how probabilities are d
 # Normal (Gaussian) Distribution  
 """
 A normal distribution is a continuous probability distribution where values tend to cluster a central value,
-and values father away from the center become less likely.
+and values farther away from the center become less likely.
 its shape is the famous bell-shape(curve)
     Probability density
         ^
