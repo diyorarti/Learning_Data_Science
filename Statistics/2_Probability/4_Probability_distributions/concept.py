@@ -25,7 +25,7 @@ A probability distribution is the pattern that describes how probabilities are d
 
 # Normal (Gaussian) Distribution  
 """
-A normal distribution is a continuous probability distribution where values tend to cluster a central value,
+A normal distribution is a continuous values probability distribution where values tend to cluster a central value,
 and values farther away from the center become less likely.
 its shape is the famous bell-shape(curve)
     Probability density
@@ -83,6 +83,7 @@ its shape is the famous bell-shape(curve)
     Probability Density Function
         P(a ≤ X ≤ b) = ∫ₐᵇ f(x) dx
         Here:
+            f(x) : probability density
             f(x) = 1 / (σ√(2π)) · e^(-((x - μ)² / (2σ²))
             x = the examining value
             μ = mean
@@ -205,6 +206,10 @@ A uniform distribution is a continuous probability distribution where all values
         denstiy = 1 / (b - a)
 
 """
+
+
+
+
  
 # Bernoulli Distribution
 """
