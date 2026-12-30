@@ -126,7 +126,7 @@ Algorithm
     Classification Threshold
 
 Cost Function
-    Loss Function (Binrary Cross Entroy)
+    Loss Function (Binrary Cross Entroy) 
     Maximum Likelihood Estimation MLE
     Convexity of the Cost Function
 
@@ -134,8 +134,6 @@ Oprimization Algorthims
     Gradient Descent 
     Batch Graidet descent
     Mini-batch Gradient Descent
-
-    
 
 Logistic Regression Assumptions
     1. Appropriate Categorical Target
@@ -188,10 +186,16 @@ Multiclass Logistic Regression
 Logistic Regression Limitations
 """
 
-# FUNDAMELTALS
-# 
+# ALGORITHM
+# Sigmoid function
 """
+The Sigmoin Function aslo known as the logistic function, is a mathematical function that transforms any 
+real-valued number into a value between 0 and 1.
 
+    mathematical formula: σ(z) = 1 / (1 + e⁻ᶻ)
+        σ(z) = sigmoid function output
+        z = input value
+        e = Euler's number (approximately 2.718)
 """
 
 
