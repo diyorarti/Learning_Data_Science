@@ -341,4 +341,77 @@ or systematically different.
 Missingness and Nonresponse Analysis is the process of investigating why observations or values are missing from a dataset,
 determining whether the missing information is systematicallt related to certain characteristics or outcomes,
 and evaluating how it may affect statistical conclusions.
+
+    Missingness Analysis: Examines missing values in variables or observations within a dataset
+    Nonresponse Analysis: Examines why selected or invited individuals fail to provide responses 
+                          potentially making the responding sample unrepresentative.
+    
+    The types of missingness
+        1. Missing Completely at Random
+        2. Missing at Random
+        3. Missing Not at Random
+    
+        How to Detect and Evaluate missingness
+            Step-1: Identify Missing values
+                    Missing rate = Missing Values / Total observations * 100
+
+            Step-2: Examine Missingness Patterns
+                    investigate whether values are missing together
+                    For example, customers who don't provide income may also be less likely to provide employment information
+                
+            Step-3: Compare missing and non-missing groups:
+                    Create a missingness indicators:
+                        R_i = { 1 if the value is observed
+                            { 0 if the value is missing 
+            
+            Step-4: Evaluate Potential Bias
+                    Ask whether exluding missing observations changes the estimates.
+
+    Nonresponse Analysis:
+        Nonresponse analysis focuses on people who were selected or invited but did not respond
+        there are two common forms:
+            Unit Nonresponse: A selected individual provides no survey response at all
+            Item Nonresponse: A participating individual answers some questions but skips others
+
+    Statistical Methods for Missingness and Nonresponse Analysis:
+        Missing-value proportions       Identify variavles with substantial missingness
+        Cross-tabulations               Compare response pattrns across categorical groups 
+        Chi-square test                 Test associations between missiness and observed categorical variables
+        T-test                          Compare observed numerical variables between response groups
+        Logistic regression             Model the probability that a value is missing or a person responds
+        Litte's MCAR test               Access whether data are compatible with MCAR assumptions
+        Sensitivity analysis            Examine how conclusions change under alternative missing-data assumptions
+"""
+
+# Descriptive Statistics and Visualization
+"""
+Descriptive Statistics and Visualization are techniques used to summarize, compare and visualize data to identify 
+patterns, differences and potential sources of bias.
+    
+    Descriptive statistics for detecting bias
+        Mean                    Sample vs population average        systematic differences in age, income, spending
+        Median                  Typical values                      differences in central tendency
+        Std                     variability between groups          one group may contain a narrower range of observations
+        Proportions             category representation             Overrepresented or underrepresented groups
+        Quantiles               distribution tails                  Exclusion of low or high values
+        Missing-value rate      Missingness across groups           systematic missing-date patterns
+
+    Visualization techniques for detecting bias
+        1. Bar charts - comparing categorical distributions
+           Bar charts are useful for comparing proportions of groups between a sample and its population.
+
+        2. Histograms - comparing numerical distributions
+           Histograms help detect differences in the distributions of numerical variables.
+
+        3. Boxplots - comparing distribution summaries
+                Boxplots are useful for comparing:
+                    - Medians
+                    - Quartiles
+                    - Interquartile ranges
+                    - Distribution spread
+                    - Potential outliers
+""" 
+
+# 
+"""
 """
