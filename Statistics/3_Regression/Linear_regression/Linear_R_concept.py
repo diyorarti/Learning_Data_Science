@@ -37,7 +37,7 @@ Model Intepretation:
         F-statistic
         Akaike information criterion (AIC)
         Bayesion information criterion (BIC)
-    Overfitting/Underfittinb
+    Overfitting/Underfitting
         Bias variance tradeoff
         Bias
         Variance  
@@ -77,16 +77,8 @@ Key Assumptions of OLS
     Detection methods:
         1. Residuals vs observation order
         2. Lag plot (comparing each residuals with previous residual)
-        3. Autocorrelation function (AFC)
-        4. Durbin-Watson statistic
-        5. Bruesch-Godfrey test
-        6. Ljuing-Box test
     Treatment methods:
         1. Add missing explanatory variables 
-        2. Add appropriate lagged variables
-        3. Newey-West/Hac standard errors
-        4. Cluster-robust standard Errors 
-        5. Generalized Least squares
 
 3.Normality of errors
     Measures the distribution of erros
@@ -177,10 +169,9 @@ Residual analysis:
         | Isolated points          | Potential outliers                    |
 
     2. Residuals vs each pridictor
-    3. Breusch-Pagan test
-    4. Normality of residuals by histogram
-    5. Q-Q plot
-    6. Skewness, Kurtosis, Jarque-Bera
+    3. Normality of residuals by histogram
+    4. Q-Q plot
+    5. Skewness, Kurtosis, Jarque-Bera
 
 
 Cook's Distance:
@@ -256,11 +247,11 @@ Univariate Feature Selection
 # F-test
 """
 F-test
-        IT mearures how much variation in target can be explained by the feature, compared with how much can't be explained 
+    IT mearures how much variation in target can be explained by the feature, compared with how much can't be explained 
         Formula: 
             F-score = target variation explained by the feature / target variation still unexplained
-        F-score -> Shows how large the explained variation is compared with the unexplained variation
-        P-value -> Shows whether the evidence is statistically significant
+            F-score -> Shows how large the explained variation is compared with the unexplained variation
+            P-value -> Shows whether the evidence is statistically significant
 
         Example:
         Predicting without feature:     | Actual price | Prediction | 
@@ -276,7 +267,7 @@ F-test
                             |  110 |      300,000 |         300,000 |
 
         Variation epxlained -> How much better after adding feature (area)
-        Variation Unexplained -> Huch error still remains after adding feature (area)
+        Variation Unexplained -> How much error still remains after adding feature (area)
 
         If the feature (area) explaines a lot of price variation and only a small amount remaining then
             F-score = larger explained variation / small unexplained variation
@@ -325,7 +316,7 @@ Mutual information measures how much information one feaure gives about another 
         X = house area
         Befor knowing the area of the house, we are uncertain about the price.
         After knowing the area, we can make a better guess about the price.
-        Therefore, hourse_area gives information about price I(area;price)
+        Therefore, house_area gives information about price I(area;price)
         X = ID
         knowing the ID usually does not help to understand anything about price
         So, I(ID;price) ≈ 0
