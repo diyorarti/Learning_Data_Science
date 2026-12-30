@@ -4,6 +4,8 @@ Central Limit Theorem
     Sampling Distribution
     Mathematical Structure of CLT 
 
+    
+
 Conditions and Assumptions of CLT
     Random Sampling
     Independence of observations
@@ -138,6 +140,8 @@ Standard Error:
             n = 25
             SE(X̄) = 20 / √25 = 20 / 5 = 4
 """
+
+
 
 # Conditions and Assumptions of the CLT
 """
