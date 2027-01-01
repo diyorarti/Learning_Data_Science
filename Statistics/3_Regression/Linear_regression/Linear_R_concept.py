@@ -59,7 +59,7 @@ Ordinary Least Squares is A Statistical method (algorithm) for choosing the best
 #  Key Assumptions
 """
 Key Assumptions of OLS 
-1. Linearity:
+1.Linearity:
     Means the relationship between the independet variables(features) and the dependent variable(target). 
     Detection methods:
         1. scatter plots (one features vs target)
@@ -68,7 +68,7 @@ Key Assumptions of OLS
         1. Tranform features by (Logarithmic, Square root, Box-Cox)
         2. Add Polynomial features
 
-2. Independence of errors:
+2.Independence of errors:
     If one error helps predict another error, the errors are dependent/correlated.
     If one error provides no information about another error, the errors are independent.
     OLS generally requires independent—or at least uncorrelated—errors.
@@ -87,7 +87,6 @@ Key Assumptions of OLS
         2. Q-Q plot
         3. Skewness
         4. Kurtosis
-        5. Jarque-Bera test or Shapiro-Wilk test
 
 4.Homoscedasticity -> measures how Residuals have approximately constant spread
     The residual changes depending on the predicted value of feature value
@@ -153,7 +152,6 @@ Key Assumptions of OLS
         2. Combine strongly related features
         3. Use Ridge Regression / Lasso Regression / Elastic Net
         4. PCA - Principal Component Analysis 
-
 """
 
 # Common techniques
@@ -328,12 +326,12 @@ Mutual information measures how much information one feaure gives about another 
 
     Formula: MI(X; Y) = Σₓ Σᵧ P(x, y) * log( P(x, y) / (P(x) * P(y)) )
         Important part:
-            P(x, y) / (P(x)P(y))
+            P(x, y) / (P(x) * P(y))
         THis compares:
             the observed joint probability 
             the joint probability expected if the variables were independent
         When the radio equals 1
-            1 = P(x, y) / (P(x)P(y))
+            1 = P(x, y) / (P(x) * P(y))
             log(1) = 0
             this comnination contributes no information
         When radio is greater than 1
@@ -357,7 +355,7 @@ Mutual information measures how much information one feaure gives about another 
             P(X = yes) = 50 / 100 = 0.50
             P(Y = Expensive) = 50 / 100 = 0.50
         If the variables were independent, we would expect:
-            P(X = yes) P(Y = expensive) = 0.50 * 0.50 = 0.25
+            P(X = yes) * P(Y = expensive) = 0.50 * 0.50 = 0.25
         But observed probability is 0.40 
         The combination “elevator and expensive” appears much more frequently than the independence expectation: 0.40 > 0.25
         
@@ -482,12 +480,11 @@ Dimensionality Reduction means:
     Dimensionality Reduction
     │
     ├── 1. Feature Selection - Keep some original features   
-    │ 
     └── 2. Feature Extraction - Create fewer new features from the original features
     
     The most common Feature Extraction methods: 
         1. Principal Component Ananlyis - PCA 
-        2. SVD 
+        2. Singular Value Decomposition - SVD 
 
     PCA (Principal Component Ananlyis)
         It takes several possibly correlated features and transform them into a smaller set of new variables called Principal components.
@@ -671,7 +668,7 @@ Evaluating the magnitude and direction of coefficients
             So area has a positive relationship with predicted price: area↑ ⇒ predicted price↑
             As apartment area increases, predicted price increases, holding other variables constant.
         Negative coefficient β_age = -1200 | β_age < 0
-            So age has a negative reolationship with predicted oruce: age↑ ⇒ predicted price↓
+            So age has a negative reolationship with predicted source: age↑ ⇒ predicted price↓
             Older buildings are associated with lower predicted apartment prices, holding other variables constant.
 
     Magnitude: How large is that change?
