@@ -446,6 +446,9 @@ means of two groups relative to their variability.
             the sample's average age is 0.5 standard deviation higher than population average age
 """
 
-#
+# Chi-Square Test
 """
+The Chi-square text (X²) is statistical hypothesis test used to evaluate whether onserved frequencies
+of categorical variables differ from expected frequencies or whether two categorical variables are associated.
+
 """

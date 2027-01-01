@@ -111,8 +111,8 @@ Three forms of alternative hypothesis:
     1.Different    Hₐ: μ_new ≠ μ_old , example Hₐ: μ ≠ 250  
     2.Greater than Hₐ: μ_new > μ_old , example Hₐ: μ > 250
     3.Less than    Hₐ: μ_new < μ_old , example Hₐ: μ < 250
-    Different(≠) form of alternative hypothesis leads a two-tailed test
-    Greater(>) or less(<) forms of alternative hypothesis lead a one-tailed test
+        Different(≠) form of alternative hypothesis leads a two-tailed test
+        Greater(>) or less(<) forms of alternative hypothesis lead a one-tailed test
 """
 
 # One-tailed vs two-tailed hypothesis
@@ -128,7 +128,7 @@ Two-tailed hypothesis:
         H₀: μ = 250
         Hₐ: μ ≠ 250
         here: we care about both possibilities: μ < 250 and μ > 250
-        So the machone could be underfilling or overfilling cups.
+        So the machine could be underfilling or overfilling cups.
         μ = 240 or μ = 260
         Visually:
             Reject H₀ | Fail to reject H₀ | Reject H₀
