@@ -412,6 +412,40 @@ patterns, differences and potential sources of bias.
                     - Potential outliers
 """ 
 
-# 
+# Standardized Mean Difference
+"""
+Standardized Mean Difference (SMD) is a statistical measure used to quantify the difference between the 
+means of two groups relative to their variability.
+
+    Why do we need SMD?
+        E-commerce company wants to determine whether its servey respondents adequately represents its customers
+        THe data scientist compares two characteristics:
+            Variable	        Population Mean     Sample Mean     Difference
+            Age	                35 years	        40 years	    +5 years
+            Monthly spending	$150	            $200	        +$50
+        here:
+            Which difference is more important? Age or spending?
+            We can not determine that from the raw differences alone
+            A five-year age difference and a$50 spending difference use different units
+            Even if both differences were expressed in the same units, their importance would depend partly on how
+            much the variable natually varies.
+            SMD solves this problem bu dividing the mean difference by a measure of standard deviation
+
+    Mathematical Formula:
+        SMD = (X̄_1 - X̄_2) / s_pooled
+        s_pooled = √((n1 - 1) s₁² + (n2 - 1) s₂²) / (n1 + n2 - 2)
+        s1, s2 = standard deviations of groups 1 and 2
+
+    Practical Example:
+        E-commerce company wants to evaluate whether a sample represents its target population in terms of customer age.
+            Statistic	        Population	    Sample
+            Mean age	        35	            40
+            Standard deviation	10	            10
+        SMD = (40 - 35) / 10 = 0.5
+        Interpretation:
+            the sample's average age is 0.5 standard deviation higher than population average age
+"""
+
+#
 """
 """
