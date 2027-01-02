@@ -40,37 +40,36 @@ Decisition Boundary (3)
         So the Decision Boundary happens when:
             w * x + b = 0
 
-_cost Function for Logistic Regression (4)
-Simplified Loss function (5)
-    Mean Squared Error _cost Function:
-        J(w, b) = 1/(2m) * Σᵢ₌₁ᵐ (ŷ⁽ⁱ⁾ - y⁽ⁱ⁾)²
-        When MSE _cost function is applied for Logistic Regression, the optimization will result non-convex function 
-            J(w, b)
-            |
-            |                      
-            |                          
-            |    /\     /\
-            |   /  \   /  \   /\    /\
-            |  /    \_/    \_/  \  /  \
-            | /   non-Convex     \/    \__
-            |/____________________________________________
-        many Local Minimums 
-    
-    Binary Cross Entropy Loss Function is used for Logistic Regression, Becuase it is convex _cost function
-        L(ŷ, y) = 1/(m) * Σᵢ₌₁ᵐ - [ y log(ŷ) + (1 - y) log(1 - ŷ) ]
+Cost Function for Logistic Regression (4)
+    Simplified Loss function (5)
+        Mean Squared Error _cost Function:
+            J(w, b) = 1/(2m) * Σᵢ₌₁ᵐ (ŷ⁽ⁱ⁾ - y⁽ⁱ⁾)²
+            When MSE _cost function is applied for Logistic Regression, the optimization will result non-convex function 
+                J(w, b)
+                |
+                |                      
+                |                          
+                |    /\     /\
+                |   /  \   /  \   /\    /\
+                |  /    \_/    \_/  \  /  \
+                | /   non-Convex     \/    \__
+                |/____________________________________________
+            many Local Minimums 
+        
+        Binary Cross Entropy Loss Function is used for Logistic Regression, Becuase it is convex _cost function
+            L(ŷ, y) = 1/(m) * Σᵢ₌₁ᵐ - [ y log(ŷ) + (1 - y) log(1 - ŷ) ]
 
-        J(w, b)
-        |\                /
-        | \              /
-        |  \            /
-        |   \  Convex  /
-        |    \        /
-        |     \      /
-        |      \____/
-        |____________________________________________
+            J(w, b)
+            |\                /
+            | \              /
+            |  \            /
+            |   \  Convex  /
+            |    \        /
+            |     \      /
+            |      \____/
+            |____________________________________________
     
 Gradient Descent Implementation (6):
-
     Gradient Descent Formula:
         w := w - α * ∂ / ∂w * J(w, b)
         b := b - α * ∂ / ∂b * J(w, b)
@@ -78,6 +77,7 @@ Gradient Descent Implementation (6):
         ∂J(w, b) / ∂wⱼ = 1/m * Σᵢ₌₁ᵐ (ŷ⁽ⁱ⁾ - y⁽ⁱ⁾) * xⱼ⁽ⁱ⁾
         ∂J(w, b) / ∂b = 1/m * Σᵢ₌₁ᵐ (ŷ⁽ⁱ⁾ - y⁽ⁱ⁾)
 
+        
 Overfitting (7):
     Overfitting happens when a model learns the traning data too well, including noise, random patterns, and 
     small details that not generalize to new data
@@ -191,11 +191,40 @@ Logistic Regression Limitations
 """
 The Sigmoin Function aslo known as the logistic function, is a mathematical function that transforms any 
 real-valued number into a value between 0 and 1.
+It is used to conver the linear combination of input features into probabilities of belonging to the positibe class (y = 1)
 
-    mathematical formula: σ(z) = 1 / (1 + e⁻ᶻ)
-        σ(z) = sigmoid function output
-        z = input value
-        e = Euler's number (approximately 2.718)
+    mathematical formula: 
+        σ(z) = 1 / (1 + e⁻ᶻ)
+            σ(z) = sigmoid function output
+            z = input value
+            e = Euler's number (approximately 2.718)
+
+    Domain: z ∈ (-∞, ∞)
+    Range:  σ(z) ∈ (0, 1)
+
+    Visual Representation:
+        σ(z)
+        1.0 |                              ____________
+            |                          ___/
+            |                       __/
+        0.5 |----------------------/--------------------
+            |                   __/
+            |               ___/
+        0.0 |______________/
+            +----------------------|--------------------> z
+            -∞                0               +∞
+        The sigmoid function creas an S-shaped curve:
+            When z is very negative, the output approaches 0.
+            When z=0, the output is 0.5.
+            When z is very positive, the output approaches 1.
+        
+    how does zero(0) can represent the midpoint(0.5) when the range is extremely asymmetric: like σ(z=0) = 1 / (1 + e⁻⁰) = 0.5 = 50%
+        For example: Z ∈ [-1, 1000000]
+        The answer:
+            0.5 is the midpoint of the sigmoid's output range, not the the midpoint of the observed input values.
+
+        
+    
 """
 
 
