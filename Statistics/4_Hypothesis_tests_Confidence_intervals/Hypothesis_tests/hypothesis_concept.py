@@ -37,7 +37,7 @@
 # What is Hypothesis testing
 """
 Hypothesis testing is a statistical method used to make an inference about a population using sample data.
-    We observe soemthing in a sample and ask whether that result is strong enough to conclude that something is happening in the population.
+    We observe something in a sample and ask whether that result is strong enough to conclude that something is happening in the population.
     Example:
         A company claims that the average delivery time μ=30 minutes
         We can't measure every delivery that has ever happened, so we take a sample of 100 deliveries and get X̄₁₀₀ = 27 minutes
@@ -146,6 +146,7 @@ One-tailed Hypothesis:
             does a new calibration make the coffee machine dispense more than 250 ml on average ?
             H₀: μ ≤ 250
             Hₐ: μ > 250
+            Hₐ: μ > population_mean
             The important direction is the right side of the distribution.
 
     Left-tailed test
@@ -176,6 +177,9 @@ The significance level α  is the threshold we choose before the test for decidi
     α = 0.05. This means that we are accepting a 5% Type I error rate.
     If H₀ is actually True, we are willing to tolerate up to 5% change of incorrevtly rejecting it.
 
+    - Smaller alpha: Stronger statistical evidence is required to reject H₀.
+    - Larger alpha: Weaker statistical evidence is sufficient to reject H₀.
+
     α = P(reject H₀ | H₀ is True) -> this is the probability of a Type I error.
 
     example: Coffee machine  
@@ -204,7 +208,7 @@ The significance level α  is the threshold we choose before the test for decidi
             the full 5% goes into one tail 
         
         two-tailed test 
-            the 5% is spit: right tail 0.025 and left tail 0.025
+            the 5% is split into: right tail 0.025 and left tail 0.025
 """
 
 # Test statistic
@@ -217,7 +221,7 @@ Test Statistic is a number that tells us how far out sample result is from what 
             Z = (x̄ - μ₀) / (σ / √n)
             x̄ = sample mean
             μ₀ = mean assumed by H₀
-            σ / √n = standard error
+            σ / √n = standard error (SE)
         example:
             H₀: μ = 250
             x̄ = 245 
@@ -244,7 +248,7 @@ The sampling Distribution under H₀ is the distribution of a statisitc we would
 and we repeatedly took many random samples.
     Suppose: H₀: μ = 250
         The H₀(null hypothesis) says that the true population is 250.
-        Now if we repeatedly take samples of the the same size: for example - n=100
+        Now if we repeatedly take samples of the the same size: for example: n=100
         Then calculate each sample mean: x̄₁, x̄₂, x̄₃, ... -> for example: 249.2, 251.1, 250.4, 248.9, 250.8
         those sample means from a sampling distribution. 
         Under H₀, that sampling distribution will be centered around μ₀=250.
@@ -270,50 +274,51 @@ Sampling distribution vs Population distribution
 The critical value and critical region are the boundaries we use to decide whether 
 a test statistic is extreme enough to reject H₀ null hypothesis.
 
-Critical Value: this is a cutoff. 
-    two-tailed Z-test with α = 0.05
-        the critial values are approximately -1.96 and 1.96 (these values are calculated from α=0.05)
-        it means:
-            if -1.96 ≤ z ≤ 1.96 -> Fail to reject H₀
-            if z < -1.96 or z > 1.96 -> Reject H₀
+    Critical Value: this is a cutoff. 
+        two-tailed Z-test with α = 0.05
+            the critial values are approximately -1.96 and 1.96 (these values are calculated from α=0.05)
+            it means:
+                if -1.96 ≤ z ≤ 1.96 -> Fail to reject H₀
+                if z < -1.96 or z > 1.96 -> Reject H₀
 
-Critical region: this is the are beyond the critical value.
-    two-tailed Z-test with α = 0.05
-        total rejecton area: 0.05
-        we split between both tails: 0.025 + 0.025
-        SO visually:
-            Reject H₀     |    Fail to Reject H₀       |    Reject H₀
-                        -1.96                         1.96
-            to outside areas are the critical regions.
+    Critical region: this is the area beyond the critical value.
+        two-tailed Z-test with α = 0.05
+            total rejection area: 0.05
+            we split between both tails: 0.025 + 0.025
+            SO visually:
+                Reject H₀     |    Fail to Reject H₀       |    Reject H₀
+                            -1.96                         1.96
+                to outside areas are the critical regions.
 
-Right-tailed test:
-    Hₐ: μ > 250   
-    α = 0.05
-    the z critical value is approximately: 1.645
-    z > 1.645 -> reject H₀
-    z ≤ 1.645 -> Fail to Reject H₀
+    Right-tailed test:
+        Hₐ: μ > 250   
+        α = 0.05
+        the z critical value is approximately: 1.645
+        z > 1.645 -> reject H₀
+        z ≤ 1.645 -> Fail to Reject H₀
 
 
-Left-tailed test:
-    Hₐ: μ < 250 
-    α = 0.05
-    the z critical value is approximately: -1.645
-    z < -1.645 -> reject H₀
-    z ≥ -1.645 -> Fail to Reject H₀
+    Left-tailed test:
+        Hₐ: μ < 250 
+        α = 0.05
+        the z critical value is approximately: -1.645
+        z < -1.645 -> reject H₀
+        z ≥ -1.645 -> Fail to Reject H₀
 
-Critical(α) Value Formula (Conveting significance level α scale to observed value scale):
-    Two-tailed:    z_c = ±Φ⁻¹(1 - α/2)
-    Right-tailed:  z_c = Φ⁻¹(1 - α) 
-    Left-tailed:   z_c = Φ⁻¹(α)
+    Critical(α) Value Formula (Conveting significance level α scale to observed value scale):
+        Two-tailed:    z_c = ±Φ⁻¹(1 - α/2)
+        Right-tailed:  z_c = Φ⁻¹(1 - α) 
+        Left-tailed:   z_c = Φ⁻¹(α)
 
-    Python imlementation:
-        from scipy.stats import norm
+        Python imlementation:
+            from scipy.stats import norm
 
-        alpha = 0.6
-        two-tailed test:  critical_value = norm.ppf(1 - alpha / 2) -> -0.524 and +0.524
-        righ-tailed test: critical_value = norm.ppf(1 - alpha) -> -0.253
-        left-tailed test: critical_value = norm.ppf(alpha) -> 0.253
+            alpha = 0.6
+            two-tailed test:  critical_value = norm.ppf(1 - alpha / 2) -> -0.524 and +0.524
+            righ-tailed test: critical_value = norm.ppf(1 - alpha) -> -0.253
+            left-tailed test: critical_value = norm.ppf(alpha) -> 0.253
 
+            norm.ppf: ppf stands for percent point function.
 """
  
 # P-value
@@ -395,11 +400,12 @@ Choosing the correct statistical test:
 Z-test is a hypothesis test used when we want to compare an observed sample result with what H₀ claims, 
 and test follows the standard normal distribution. 
 Formula: Z = (observed result - value expected under H₀) / standard error
-    in words: how many standard error awa is the observed result from what H₀ predicts ?
+    in words: how many standard error away is the observed result from what H₀ predicts ?
     Example:
         A company claims:  H₀:μ = 250
         Sample: x̄ = 246
-        Suppose: σ = 20 | n = 100
+        Suppose: σ = 20 
+                 n = 100
         Standard Error: SE = σ / √n = 20 / √100 = 2
         Z-test: Z = (246 - 250) / 2 = -4 / 2 = -2
         The observed sample mean is 2 standard errors below the mean predicted by H₀ 
@@ -412,17 +418,17 @@ Formula: Z = (observed result - value expected under H₀) / standard error
             4.population standard deviation σ is known
         Example:
             company claims that the average bottle volume 500:
-            H₀: μ = 500 
-            Hₐ: μ ≠ 500 
+                H₀: μ = 500 
+                Hₐ: μ ≠ 500 
         Formula:
             Z = (x̄ - μ) / (σ / √n)
     
     Two-sample Z-test for means 
         When to use:
-            1.you have two independet groups
-            2.outcome is numerical
+            1.you have two independent groups
+            2.outcomes are numerical
             3.you compare their population means
-            4.population stadard deviations are known
+            4.population standard deviations are known
         Example:
             is average salary different between Company A and Company B ?
             H₀: μ_A = μ_B
@@ -430,7 +436,7 @@ Formula: Z = (observed result - value expected under H₀) / standard error
             the idea is: Observed difference = x̄_A - x̄_B 
         Formula:
             Z = ((X̄_A - X̄_B) - (μ_A - μ_B)₀) / √((σ_A² / n_A) + (σ_B² / n_B))
-            under H₀: H₀: μ_A = μ_B
+            under H₀: μ_A = μ_B
             Formula: (X̄_A - X̄_B) / √((σ_A² / n_A) + (σ_B² / n_B))
 
     One-proportion Z-test:
@@ -464,11 +470,11 @@ T-tests are Hypothesis statistical tests. It is mainly used when population σ i
     One-Sample T-test:
         compare one sample mean to a hypothesized population mean
         Formula:
-            t = (X̄ - μ₀) / (s / √n) 
+            t = (X̄ - μ₀) / (s / √n)  or t = (X̄ - μ₀) / SE
             X̄ : Sample mean
             μ₀: Hypothesized population mean
             s : Sample standard deviation
-            √n: sample size sqare root
+            √n: sample size square root
 
 
     Independent two-sample T-test:
@@ -478,17 +484,17 @@ T-tests are Hypothesis statistical tests. It is mainly used when population σ i
         under Null Hpothesis(H₀): (μ_A - μ_B) = 0
         Formula:
             t = (X̄_A - X̄_B) / √((s_A² / n_A) + (s_B² / n_B))
-            X̄_A = Sample A mean
-            X̄_B = Sample B mean
-            s_A = Sample A std
-            s_B = Sample B std
-            n_A = Sample A size
-            n_B = Sample B size
+                X̄_A = Sample A mean
+                X̄_B = Sample B mean
+                s_A = Sample A std
+                s_B = Sample B std
+                n_A = Sample A size
+                n_B = Sample B size
 
         degrees of freedom formula:
-            df_value = ((s_A² / n_A) + (s_B² / n_B))² / (((s_A² / n_A)² / (n_A - 1)) + ((s_B² / n_B)² / (n_B - 1)))
+            df_value = ((s_A² / n_A) + (s_B² / n_B) )² / (((s_A² / n_A)² / (n_A - 1))+ ( (s_B² / n_B)²/ (n_B - 1)))
 
-    Paired T-test 
+    Paired/Dependent T-test 
         compare two related measurements, such as before vs after measurements on the same people.
         Formula:
             t = (d̄ - μ_d0) / (s_d / √n)
@@ -518,7 +524,7 @@ Chi-square test is mainly used for categorical data counts or frequencies
                 Does the observed distribution differ significantly from the expected distributuon ?
             Hypotheis:
                 H₀ : The observed distrubution follows the expected distribution
-                Hₐ : The observed fistribution doesn't follow the exptected distribution                
+                Hₐ : The observed distribution doesn't follow the exptected distribution                
             Formula:
                 χ² = Σ ((Oᵢ - Eᵢ)² / Eᵢ)
                 Oᵢ = observed count from category i
